@@ -1,221 +1,395 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="920" viewBox="0 0 1000 920" role="img" aria-labelledby="title desc">
-  <title id="title">Soumit Manna Identity Core</title>
-  <desc id="desc">Animated identity core showing the multidimensional disciplines of Soumit Manna.</desc>
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1000" height="960"
+     viewBox="0 0 1000 960"
+     role="img" aria-labelledby="title desc">
+
+  <title id="title">SM — Identity Core</title>
+  <desc id="desc">
+    Seven orbiting disciplines surrounding a luminous glass sphere.
+    Artificial Intelligence and Research, Software, Cyber Security,
+    Athleticism, Visual Design, Photography and Content Creation.
+  </desc>
 
   <style>
-    .orbitA {
-      transform-origin: 500px 390px;
-      animation: spinA 26s linear infinite;
+    .ring-one {
+      transform-origin: 500px 465px;
+      animation: rotate 38s linear infinite;
     }
-    .orbitB {
-      transform-origin: 500px 390px;
-      animation: spinB 18s linear infinite reverse;
+
+    .ring-two {
+      transform-origin: 500px 465px;
+      animation: rotate 49s linear infinite reverse;
     }
-    .orbitC {
-      transform-origin: 500px 390px;
-      animation: spinC 32s linear infinite;
+
+    .ring-three {
+      transform-origin: 500px 465px;
+      animation: rotate 58s linear infinite;
     }
-    .floatCore {
-      animation: floatCore 7s ease-in-out infinite;
+
+    .satellite {
+      transform-origin: 500px 465px;
+      animation: rotate 84s linear infinite;
     }
-    .nodePulse {
-      animation: nodePulse 6s ease-in-out infinite;
+
+    .upright {
+      transform-origin: 0px 0px;
+      animation: rotate 84s linear infinite reverse;
     }
-    .signal {
-      animation: signalRun 4.8s ease-in-out infinite;
+
+    .trace {
+      stroke-dasharray: 27 973;
+      animation: travel 15s linear infinite;
     }
-    .signal2 {
-      animation: signalRun 5.6s ease-in-out infinite;
+
+    .reverse {
+      animation-direction: reverse;
     }
-    .signal3 {
-      animation: signalRun 6.2s ease-in-out infinite;
+
+    .pearl-glow {
+      animation: breathe 6s ease-in-out infinite;
     }
-    .signal4 {
-      animation: signalRun 5.2s ease-in-out infinite;
-    }
-    .signal5 {
-      animation: signalRun 6.8s ease-in-out infinite;
-    }
-    .pointer {
-      animation: pointerPulse 4s ease-in-out infinite;
-    }
-    .pointer2 {
-      animation: pointerPulse 5.2s ease-in-out infinite;
-    }
-    .pointer3 {
-      animation: pointerPulse 6s ease-in-out infinite;
-    }
-    .pointer4 {
-      animation: pointerPulse 4.8s ease-in-out infinite;
-    }
-    .pointer5 {
-      animation: pointerPulse 5.8s ease-in-out infinite;
-    }
-    @keyframes spinA {
+
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
       to { transform: rotate(360deg); }
     }
-    @keyframes spinB {
-      to { transform: rotate(360deg); }
+
+    @keyframes travel {
+      to { stroke-dashoffset: -1000; }
     }
-    @keyframes spinC {
-      to { transform: rotate(360deg); }
+
+    @keyframes breathe {
+      0%, 100% { opacity: .55; }
+      50% { opacity: .85; }
     }
-    @keyframes floatCore {
-      0%,100% { transform: translateY(0px); }
-      50% { transform: translateY(-6px); }
-    }
-    @keyframes nodePulse {
-      0%,100% { opacity: .85; }
-      50% { opacity: .4; }
-    }
-    @keyframes signalRun {
-      0% { stroke-dashoffset: 240; opacity: .18; }
-      35% { opacity: .85; }
-      100% { stroke-dashoffset: 0; opacity: .18; }
-    }
-    @keyframes pointerPulse {
-      0%,100% { opacity: .45; transform: translateX(0px); }
-      50% { opacity: 1; transform: translateX(3px); }
-    }
+
     @media (prefers-reduced-motion: reduce) {
-      .orbitA, .orbitB, .orbitC, .floatCore, .nodePulse,
-      .signal, .signal2, .signal3, .signal4, .signal5,
-      .pointer, .pointer2, .pointer3, .pointer4, .pointer5 {
-        animation: none;
+      .ring-one, .ring-two, .ring-three,
+      .satellite, .upright, .trace, .pearl-glow {
+        animation: none !important;
       }
+    }
+
+    .pill {
+      fill: #172019;
+      stroke: #A3B4A4;
+      stroke-opacity: .8;
+      stroke-width: 1.4;
+    }
+
+    .label {
+      font-family: Consolas, monospace;
+      font-size: 17px;
+      letter-spacing: .4px;
+      fill: #F0F0ED;
+      text-anchor: middle;
+      dominant-baseline: middle;
     }
   </style>
 
   <defs>
-    <radialGradient id="coreFill" cx="35%" cy="28%" r="75%">
-      <stop offset="0%" stop-color="#5B695F"/>
-      <stop offset="45%" stop-color="#2B342E"/>
-      <stop offset="75%" stop-color="#171B19"/>
+
+    <!-- Carbon background -->
+
+    <radialGradient id="background">
+      <stop offset="0%" stop-color="#202B24"/>
+      <stop offset="65%" stop-color="#121816"/>
       <stop offset="100%" stop-color="#101113"/>
     </radialGradient>
 
-    <radialGradient id="nodeFill" cx="35%" cy="28%" r="75%">
-      <stop offset="0%" stop-color="#E6EEE2"/>
-      <stop offset="52%" stop-color="#BDD0B9"/>
-      <stop offset="100%" stop-color="#667567"/>
+    <!-- Signature luminous glass -->
+
+    <radialGradient id="glass" cx="32%" cy="22%" r="85%">
+      <stop offset="0%" stop-color="#C6D9BE"/>
+      <stop offset="16%" stop-color="#859D83"/>
+      <stop offset="38%" stop-color="#465B48"/>
+      <stop offset="68%" stop-color="#1A2920"/>
+      <stop offset="84%" stop-color="#354B39"/>
+      <stop offset="95%" stop-color="#9DB39A"/>
+      <stop offset="100%" stop-color="#536B55"/>
     </radialGradient>
 
-    <linearGradient id="lineGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#BDD0B9" stop-opacity=".19"/>
+      <stop offset="60%" stop-color="#BDD0B9" stop-opacity=".06"/>
+      <stop offset="100%" stop-color="#BDD0B9" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="pearl" cx="30%" cy="25%" r="80%">
+      <stop offset="0%" stop-color="#F0F0ED"/>
+      <stop offset="50%" stop-color="#C8DAC1"/>
+      <stop offset="100%" stop-color="#819981"/>
+    </radialGradient>
+
+    <linearGradient id="ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#BDD0B9" stop-opacity=".06"/>
+      <stop offset="45%" stop-color="#BDD0B9" stop-opacity=".55"/>
+      <stop offset="75%" stop-color="#BDD0B9" stop-opacity=".12"/>
+      <stop offset="100%" stop-color="#BDD0B9" stop-opacity=".7"/>
+    </linearGradient>
+
+    <linearGradient id="headerLine">
       <stop offset="0%" stop-color="#BDD0B9" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#BDD0B9" stop-opacity=".95"/>
+      <stop offset="50%" stop-color="#BDD0B9"/>
       <stop offset="100%" stop-color="#BDD0B9" stop-opacity="0"/>
     </linearGradient>
 
-    <filter id="shadow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="14"/>
+    <!-- Soft light diffusion -->
+
+    <filter id="glow" x="-150%" y="-150%" width="400%" height="400%">
+      <feGaussianBlur stdDeviation="5"/>
     </filter>
+
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="15"/>
+    </filter>
+
+    <filter id="sheen" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8"/>
+    </filter>
+
+    <clipPath id="sphereClip">
+      <circle cx="500" cy="465" r="132"/>
+    </clipPath>
+
+    <!-- Reusable illuminated satellite -->
+
+    <g id="pearlNode">
+      <circle class="pearl-glow" r="13"
+              fill="#BDD0B9" opacity=".55"
+              filter="url(#glow)"/>
+      <circle r="11" fill="none"
+              stroke="#BDD0B9" stroke-opacity=".7"/>
+      <circle r="7" fill="url(#pearl)"/>
+    </g>
+
   </defs>
 
-  <rect width="1000" height="920" rx="22" fill="#101113"/>
+  <!-- Main frame -->
 
-  <text x="500" y="74" text-anchor="middle"
+  <rect width="1000" height="960" rx="24" fill="#101113"/>
+
+  <rect x="18" y="18" width="964" height="924"
+        rx="24" fill="url(#background)"
+        stroke="#A3B4A4" stroke-opacity=".65"
+        stroke-width="1.5"/>
+
+  <!-- Header -->
+
+  <text x="500" y="84" text-anchor="middle"
         font-family="Consolas, monospace"
-        font-size="20" letter-spacing="4"
-        fill="#A3A3A3">SM / IDENTITY CORE</text>
+        font-size="24" letter-spacing="7"
+        fill="#F0F0ED">SM / IDENTITY CORE</text>
 
-  <text x="500" y="860" text-anchor="middle"
+  <path d="M435 118 H565"
+        stroke="url(#headerLine)"
+        stroke-width="3" filter="url(#glow)"/>
+
+  <path d="M435 118 H565"
+        stroke="url(#headerLine)" stroke-width="2"/>
+
+  <!-- Ambient illumination -->
+
+  <circle cx="500" cy="465" r="255" fill="url(#halo)"/>
+
+  <circle cx="500" cy="465" r="300"
+          fill="none" stroke="#BDD0B9"
+          stroke-opacity=".13"/>
+
+  <circle cx="500" cy="465" r="239"
+          fill="none" stroke="#BDD0B9"
+          stroke-opacity=".08"/>
+
+  <!-- Independently rotating inner orbits -->
+
+  <g class="ring-one" fill="none"
+     stroke="url(#ring)" stroke-width="1.5">
+
+    <ellipse cx="500" cy="465" rx="258" ry="102"/>
+
+    <ellipse class="trace" cx="500" cy="465"
+             rx="258" ry="102" pathLength="1000"
+             stroke="#D9E8D2" stroke-width="3"
+             stroke-linecap="round"/>
+
+  </g>
+
+  <g class="ring-two" fill="none"
+     stroke="url(#ring)" stroke-width="1.5">
+
+    <ellipse cx="500" cy="465" rx="275" ry="108"
+             transform="rotate(60 500 465)"/>
+
+    <ellipse class="trace reverse"
+             cx="500" cy="465" rx="275" ry="108"
+             transform="rotate(60 500 465)"
+             pathLength="1000" stroke="#BDD0B9"
+             stroke-width="3" stroke-linecap="round"/>
+
+  </g>
+
+  <g class="ring-three" fill="none"
+     stroke="url(#ring)" stroke-width="1.4">
+
+    <ellipse cx="500" cy="465" rx="264" ry="96"
+             transform="rotate(-60 500 465)"/>
+
+    <ellipse class="trace"
+             cx="500" cy="465" rx="264" ry="96"
+             transform="rotate(-60 500 465)"
+             pathLength="1000" stroke="#BDD0B9"
+             stroke-width="2.5" stroke-linecap="round"/>
+
+  </g>
+
+  <!-- Central glass sphere -->
+
+  <circle cx="500" cy="465" r="138"
+          fill="#BDD0B9" opacity=".19"
+          filter="url(#soft)"/>
+
+  <circle cx="500" cy="465" r="132"
+          fill="url(#glass)"
+          stroke="#BDD0B9"
+          stroke-width="1.6"
+          stroke-opacity=".85"/>
+
+  <!-- Dimensional reflections -->
+
+  <g clip-path="url(#sphereClip)">
+
+    <ellipse cx="448" cy="357" rx="58" ry="18"
+             transform="rotate(-28 448 357)"
+             fill="#EFF8E8" opacity=".6"
+             filter="url(#sheen)"/>
+
+    <path d="M568 570 Q638 526 623 466"
+          stroke="#D3E7CB" stroke-width="14"
+          opacity=".65" filter="url(#sheen)"
+          fill="none"/>
+
+    <ellipse cx="500" cy="465" rx="131" ry="45"
+             transform="rotate(25 500 465)"
+             fill="none" stroke="#BDD0B9"
+             opacity=".12"/>
+
+  </g>
+
+  <text x="500" y="498"
+        text-anchor="middle"
+        font-family="Arial, Helvetica, sans-serif"
+        font-weight="700" font-size="102"
+        letter-spacing="-4"
+        fill="#F0F0ED">SM</text>
+
+  <!-- 01 / AI and Research -->
+
+  <g class="satellite">
+    <g transform="translate(500 165)">
+      <g class="upright">
+        <rect class="pill" x="-92" y="-21"
+              width="184" height="42" rx="21"/>
+        <use xlink:href="#pearlNode" x="-72" y="0"/>
+        <text class="label" x="12" y="1">AI &amp; RESEARCH</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- 02 / Software -->
+
+  <g class="satellite">
+    <g transform="translate(734.55 277.95)">
+      <g class="upright">
+        <rect class="pill" x="-66" y="-21"
+              width="132" height="42" rx="21"/>
+        <use xlink:href="#pearlNode" x="-46" y="0"/>
+        <text class="label" x="12" y="1">SOFTWARE</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- 03 / Cyber Security -->
+
+  <g class="satellite">
+    <g transform="translate(792.48 531.76)">
+      <g class="upright">
+        <rect class="pill" x="-98" y="-21"
+              width="196" height="42" rx="21"/>
+        <use xlink:href="#pearlNode" x="-78" y="0"/>
+        <text class="label" x="12" y="1">CYBER SECURITY</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- 04 / Athleticism -->
+
+  <g class="satellite">
+    <g transform="translate(630.17 735.29)">
+      <g class="upright">
+        <rect class="pill" x="-82" y="-21"
+              width="164" height="42" rx="21"/>
+        <use xlink:href="#pearlNode" x="-62" y="0"/>
+        <text class="label" x="12" y="1">ATHLETICISM</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- 05 / Visual Design -->
+
+  <g class="satellite">
+    <g transform="translate(369.83 735.29)">
+      <g class="upright">
+        <rect class="pill" x="-92" y="-21"
+              width="184" height="42" rx="21"/>
+        <use xlink:href="#pearlNode" x="-72" y="0"/>
+        <text class="label" x="12" y="1">VISUAL DESIGN</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- 06 / Photography -->
+
+  <g class="satellite">
+    <g transform="translate(207.52 531.76)">
+      <g class="upright">
+        <rect class="pill" x="-82" y="-21"
+              width="164" height="42" rx="21"/>
+        <use xlink:href="#pearlNode" x="-62" y="0"/>
+        <text class="label" x="12" y="1">PHOTOGRAPHY</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- 07 / Content Creation -->
+
+  <g class="satellite">
+    <g transform="translate(265.45 277.95)">
+      <g class="upright">
+        <rect class="pill" x="-108" y="-21"
+              width="216" height="42" rx="21"/>
+        <use xlink:href="#pearlNode" x="-88" y="0"/>
+        <text class="label" x="12" y="1">CONTENT CREATION</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Signature footer -->
+
+  <text x="500" y="868"
+        text-anchor="middle"
         font-family="Consolas, monospace"
-        font-size="18" letter-spacing="3"
-        fill="#BDD0B9">ONE IDENTITY. MULTIPLE DISCIPLINES.</text>
+        font-size="19" letter-spacing="4"
+        fill="#F0F0ED">
+    ONE IDENTITY. MULTIPLE DISCIPLINES.
+  </text>
 
-  <text x="500" y="888" text-anchor="middle"
+  <text x="500" y="904"
+        text-anchor="middle"
         font-family="Consolas, monospace"
-        font-size="12" letter-spacing="2"
-        fill="#A3A3A3">ENGINEERING / CREATIVITY / DISCIPLINE</text>
+        font-size="13" letter-spacing="3.5"
+        fill="#BDD0B9">
+    ENGINEERING / CREATIVITY / DISCIPLINE
+  </text>
 
-  <!-- depth shadow -->
-  <ellipse cx="500" cy="500" rx="125" ry="24" fill="#000000" opacity=".55" filter="url(#shadow)"/>
-
-  <!-- orbit rings -->
-  <g class="orbitA" fill="none" stroke="#BDD0B9">
-    <ellipse cx="500" cy="390" rx="265" ry="102" opacity=".24" stroke-width="1.4"/>
-  </g>
-  <g class="orbitB" fill="none" stroke="#BDD0B9">
-    <ellipse cx="500" cy="390" rx="265" ry="102" transform="rotate(55 500 390)" opacity=".18" stroke-width="1.4"/>
-  </g>
-  <g class="orbitC" fill="none" stroke="#BDD0B9">
-    <ellipse cx="500" cy="390" rx="265" ry="102" transform="rotate(-55 500 390)" opacity=".18" stroke-width="1.4"/>
-  </g>
-  <g fill="none" stroke="#BDD0B9">
-    <circle cx="500" cy="390" r="190" opacity=".11" stroke-width="1.2"/>
-    <circle cx="500" cy="390" r="145" opacity=".08" stroke-width="1.2"/>
-  </g>
-
-  <!-- central core -->
-  <g class="floatCore">
-    <circle cx="500" cy="390" r="114" fill="url(#coreFill)" stroke="#7C8D7D" stroke-width="2"/>
-    <ellipse cx="468" cy="337" rx="44" ry="18" fill="#FFFFFF" opacity=".06" transform="rotate(-20 468 337)"/>
-    <text x="500" y="406" text-anchor="middle"
-          font-family="Arial, Helvetica, sans-serif"
-          font-size="84" font-weight="700" letter-spacing="-4"
-          fill="#F0F0ED">SM</text>
-  </g>
-
-  <!-- top AI & Research -->
-  <line x1="500" y1="390" x2="500" y2="168" stroke="#BDD0B9" stroke-opacity=".18" stroke-width="2"/>
-  <line class="signal" x1="500" y1="390" x2="500" y2="168" stroke="url(#lineGlow)" stroke-width="3" stroke-dasharray="80 160"/>
-  <circle cx="500" cy="168" r="16" fill="none" stroke="#BDD0B9" stroke-opacity=".18" stroke-width="1.2"/>
-  <circle class="nodePulse" cx="500" cy="168" r="9" fill="url(#nodeFill)"/>
-  <line x1="500" y1="135" x2="500" y2="108" stroke="#BDD0B9" stroke-opacity=".35" stroke-width="1.5"/>
-  <circle class="pointer" cx="500" cy="102" r="4" fill="#BDD0B9"/>
-  <text x="500" y="92" text-anchor="middle" font-family="Consolas, monospace" font-size="20" fill="#BDD0B9">AI &amp; RESEARCH</text>
-
-  <!-- upper right software -->
-  <line x1="500" y1="390" x2="688" y2="240" stroke="#BDD0B9" stroke-opacity=".18" stroke-width="2"/>
-  <line class="signal2" x1="500" y1="390" x2="688" y2="240" stroke="url(#lineGlow)" stroke-width="3" stroke-dasharray="80 160"/>
-  <circle cx="688" cy="240" r="16" fill="none" stroke="#BDD0B9" stroke-opacity=".18" stroke-width="1.2"/>
-  <circle class="nodePulse" cx="688" cy="240" r="9" fill="url(#nodeFill)" style="animation-delay:.6s"/>
-  <line x1="713" y1="222" x2="772" y2="186" stroke="#BDD0B9" stroke-opacity=".35" stroke-width="1.5"/>
-  <circle class="pointer2" cx="780" cy="181" r="4" fill="#BDD0B9"/>
-  <text x="800" y="186" font-family="Consolas, monospace" font-size="20" fill="#BDD0B9">SOFTWARE</text>
-
-  <!-- right cybersecurity -->
-  <line x1="500" y1="390" x2="748" y2="390" stroke="#BDD0B9" stroke-opacity=".18" stroke-width="2"/>
-  <line class="signal3" x1="500" y1="390" x2="748" y2="390" stroke="url(#lineGlow)" stroke-width="3" stroke-dasharray="80 170"/>
-  <circle cx="748" cy="390" r="16" fill="none" stroke="#BDD0B9" stroke-opacity=".18" stroke-width="1.2"/>
-  <circle class="nodePulse" cx="748" cy="390" r="9" fill="url(#nodeFill)" style="animation-delay:1.2s"/>
-  <line x1="774" y1="390" x2="855" y2="390" stroke="#BDD0B9" stroke-opacity=".35" stroke-width="1.5"/>
-  <circle class="pointer3" cx="863" cy="390" r="4" fill="#BDD0B9"/>
-  <text x="884" y="396" font-family="Consolas, monospace" font-size="20" fill="#BDD0B9">CYBERSECURITY</text>
-
-  <!-- lower right athleticism -->
-  <line x1="500" y1="390" x2="676" y2="556" stroke="#BDD0B9" stroke-opacity=".18" stroke-width="2"/>
-  <line class="signal4" x1="500" y1="390" x2="676" y2="556" stroke="url(#lineGlow)" stroke-width="3" stroke-dasharray="80 160"/>
-  <circle cx="676" cy="556" r="16" fill="none" stroke="#BDD0B9" stroke-opacity=".18" stroke-width="1.2"/>
-  <circle class="nodePulse" cx="676" cy="556" r="9" fill="url(#nodeFill)" style="animation-delay:.9s"/>
-  <line x1="700" y1="575" x2="783" y2="638" stroke="#BDD0B9" stroke-opacity=".35" stroke-width="1.5"/>
-  <circle class="pointer4" cx="791" cy="644" r="4" fill="#BDD0B9"/>
-  <text x="810" y="650" font-family="Consolas, monospace" font-size="20" fill="#BDD0B9">ATHLETICISM</text>
-
-  <!-- lower left visual design -->
-  <line x1="500" y1="390" x2="324" y2="556" stroke="#BDD0B9" stroke-opacity=".18" stroke-width="2"/>
-  <line class="signal5" x1="500" y1="390" x2="324" y2="556" stroke="url(#lineGlow)" stroke-width="3" stroke-dasharray="80 160"/>
-  <circle cx="324" cy="556" r="16" fill="none" stroke="#BDD0B9" stroke-opacity=".18" stroke-width="1.2"/>
-  <circle class="nodePulse" cx="324" cy="556" r="9" fill="url(#nodeFill)" style="animation-delay:1.4s"/>
-  <line x1="300" y1="575" x2="196" y2="638" stroke="#BDD0B9" stroke-opacity=".35" stroke-width="1.5"/>
-  <circle class="pointer5" cx="188" cy="644" r="4" fill="#BDD0B9"/>
-  <text x="32" y="650" font-family="Consolas, monospace" font-size="20" fill="#BDD0B9">VISUAL DESIGN</text>
-
-  <!-- left photography -->
-  <line x1="500" y1="390" x2="252" y2="390" stroke="#BDD0B9" stroke-opacity=".18" stroke-width="2"/>
-  <line class="signal2" x1="500" y1="390" x2="252" y2="390" stroke="url(#lineGlow)" stroke-width="3" stroke-dasharray="80 170"/>
-  <circle cx="252" cy="390" r="16" fill="none" stroke="#BDD0B9" stroke-opacity=".18" stroke-width="1.2"/>
-  <circle class="nodePulse" cx="252" cy="390" r="9" fill="url(#nodeFill)" style="animation-delay:1.7s"/>
-  <line x1="226" y1="390" x2="136" y2="390" stroke="#BDD0B9" stroke-opacity=".35" stroke-width="1.5"/>
-  <circle class="pointer2" cx="128" cy="390" r="4" fill="#BDD0B9"/>
-  <text x="22" y="396" font-family="Consolas, monospace" font-size="20" fill="#BDD0B9">PHOTOGRAPHY</text>
-
-  <!-- upper left content creation -->
-  <line x1="500" y1="390" x2="312" y2="240" stroke="#BDD0B9" stroke-opacity=".18" stroke-width="2"/>
-  <line class="signal4" x1="500" y1="390" x2="312" y2="240" stroke="url(#lineGlow)" stroke-width="3" stroke-dasharray="80 160"/>
-  <circle cx="312" cy="240" r="16" fill="none" stroke="#BDD0B9" stroke-opacity=".18" stroke-width="1.2"/>
-  <circle class="nodePulse" cx="312" cy="240" r="9" fill="url(#nodeFill)" style="animation-delay:2s"/>
-  <line x1="286" y1="222" x2="164" y2="186" stroke="#BDD0B9" stroke-opacity=".35" stroke-width="1.5"/>
-  <circle class="pointer3" cx="156" cy="181" r="4" fill="#BDD0B9"/>
-  <text x="18" y="186" font-family="Consolas, monospace" font-size="20" fill="#BDD0B9">CONTENT CREATION</text>
 </svg>
