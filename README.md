@@ -35,3 +35,13 @@ Currently open to internship opportunities in Cybersecurity and Software Develop
 </p>
 
 ---
+
+`03 / PERSONAL SOURCE`
+
+## Identity, expressed through code.
+
+<p align="center">
+  <img src="./assets/personal-source.svg" width="100%" alt="Soumit Manna — Personal Python Source Code"/>
+</p>
+
+---
