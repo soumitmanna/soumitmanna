@@ -1,0 +1,275 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="1010"
+     viewBox="0 0 1000 1010"
+     role="img" aria-labelledby="title desc">
+
+  <title id="title">SM — Personal Source Code</title>
+  <desc id="desc">
+    A personalized Python identity representing Soumit Manna's
+    multidisciplinary interests and philosophy.
+  </desc>
+
+  <style>
+    .code {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 23px;
+      fill: #F0F0ED;
+    }
+
+    .numbers {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 19px;
+      text-anchor: end;
+      fill: #747D75;
+    }
+
+    .comment { fill: #919D92; }
+    .keyword { fill: #A6B8CB; }
+    .string { fill: #BDD0B9; }
+    .name { fill: #E0D6B8; }
+    .operator { fill: #A3A3A3; }
+
+    .cursor {
+      animation: blink 1.6s ease-in-out infinite;
+    }
+
+    .indicator {
+      animation: breathe 5s ease-in-out infinite;
+    }
+
+    .ambient {
+      animation: ambientPulse 12s ease-in-out infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: .1; }
+    }
+
+    @keyframes breathe {
+      0%, 100% { opacity: .9; }
+      50% { opacity: .35; }
+    }
+
+    @keyframes ambientPulse {
+      0%, 100% { opacity: .65; }
+      50% { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .indicator, .ambient {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <defs>
+
+    <!-- Signature carbon surface -->
+
+    <linearGradient id="surface"
+                    x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101113"/>
+      <stop offset="65%" stop-color="#131715"/>
+      <stop offset="100%" stop-color="#1C2820"/>
+    </linearGradient>
+
+    <!-- Luminous sage ambient lighting -->
+
+    <radialGradient id="ambientGlow">
+      <stop offset="0%" stop-color="#BDD0B9"
+            stop-opacity=".19"/>
+      <stop offset="45%" stop-color="#8FA28D"
+            stop-opacity=".08"/>
+      <stop offset="100%" stop-color="#BDD0B9"
+            stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="border"
+                    x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#738574"/>
+      <stop offset="40%" stop-color="#353638"/>
+      <stop offset="70%" stop-color="#465749"/>
+      <stop offset="100%" stop-color="#BDD0B9"/>
+    </linearGradient>
+
+    <radialGradient id="pearl" cx="30%" cy="25%" r="80%">
+      <stop offset="0%" stop-color="#F0F0ED"/>
+      <stop offset="50%" stop-color="#BDD0B9"/>
+      <stop offset="100%" stop-color="#819981"/>
+    </radialGradient>
+
+    <linearGradient id="divider">
+      <stop offset="0%" stop-color="#353638"/>
+      <stop offset="50%" stop-color="#526354"/>
+      <stop offset="100%" stop-color="#353638"/>
+    </linearGradient>
+
+    <filter id="glow"
+            x="-200%" y="-200%"
+            width="500%" height="500%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
+    <clipPath id="frame">
+      <rect x="18" y="18" width="964" height="974" rx="22"/>
+    </clipPath>
+
+  </defs>
+
+  <!-- Main editor frame -->
+
+  <rect width="1000" height="1010" rx="26" fill="#101113"/>
+
+  <rect x="18" y="18" width="964" height="974"
+        rx="22" fill="url(#surface)"
+        stroke="url(#border)" stroke-width="1.5"/>
+
+  <g clip-path="url(#frame)">
+
+    <ellipse class="ambient"
+             cx="955" cy="965" rx="520" ry="420"
+             fill="url(#ambientGlow)"/>
+
+    <!-- Editor title bar -->
+
+    <rect x="18" y="18" width="964" height="82"
+          fill="#FFFFFF" opacity=".012"/>
+
+    <circle cx="53" cy="59" r="10"
+            fill="#BDD0B9" opacity=".6"
+            filter="url(#glow)"/>
+
+    <circle cx="53" cy="59" r="6" fill="url(#pearl)"/>
+    <circle cx="77" cy="59" r="6" fill="#526354"/>
+    <circle cx="101" cy="59" r="6" fill="#353638"/>
+
+    <text x="137" y="66"
+          font-family="Consolas, monospace"
+          font-size="22" fill="#A3A3A3">soumit.py</text>
+
+    <text x="947" y="64"
+          text-anchor="end"
+          font-family="Consolas, monospace"
+          font-size="15" letter-spacing="3"
+          fill="#BDD0B9">SM / SOURCE</text>
+
+    <path d="M18 100 H982"
+          stroke="url(#divider)" stroke-width="1.2"/>
+
+    <!-- Indentation guides -->
+
+    <g stroke="#BDD0B9" stroke-opacity=".09"
+       stroke-width="1">
+      <path d="M147 252 V791"/>
+      <path d="M202 354 V590"/>
+      <path d="M202 751 V791"/>
+    </g>
+
+    <!-- Line numbers -->
+
+    <g class="numbers">
+      <text x="76" y="153">01</text>
+      <text x="76" y="187">02</text>
+      <text x="76" y="221">03</text>
+      <text x="76" y="255">04</text>
+      <text x="76" y="289">05</text>
+      <text x="76" y="323">06</text>
+      <text x="76" y="357">07</text>
+      <text x="76" y="391">08</text>
+      <text x="76" y="425">09</text>
+      <text x="76" y="459">10</text>
+      <text x="76" y="493">11</text>
+      <text x="76" y="527">12</text>
+      <text x="76" y="561">13</text>
+      <text x="76" y="595">14</text>
+      <text x="76" y="629">15</text>
+      <text x="76" y="663">16</text>
+      <text x="76" y="697">17</text>
+      <text x="76" y="731">18</text>
+      <text x="76" y="765">19</text>
+      <text x="76" y="799">20</text>
+      <text x="76" y="833">21</text>
+      <text x="76" y="867">22</text>
+      <text x="76" y="901">23</text>
+    </g>
+
+    <!-- Personalized Python source -->
+
+    <g class="code" xml:space="preserve">
+
+      <text x="110" y="153" class="comment"># Identity is never a finished product.</text>
+
+      <text x="110" y="221"><tspan class="keyword">class</tspan> <tspan class="name">Soumit</tspan>:</text>
+
+      <text x="165" y="255">foundation <tspan class="operator">=</tspan> <tspan class="string">"CSE · Artificial Intelligence"</tspan></text>
+
+      <text x="165" y="323">domains <tspan class="operator">=</tspan> [</text>
+
+      <text x="220" y="357"><tspan class="string">"AI &amp; Research"</tspan>,</text>
+
+      <text x="220" y="391"><tspan class="string">"Software Engineering"</tspan>,</text>
+
+      <text x="220" y="425"><tspan class="string">"Cybersecurity"</tspan>,</text>
+
+      <text x="220" y="459"><tspan class="string">"Visual Design"</tspan>,</text>
+
+      <text x="220" y="493"><tspan class="string">"Photography"</tspan>,</text>
+
+      <text x="220" y="527"><tspan class="string">"Content Creation"</tspan>,</text>
+
+      <text x="220" y="561"><tspan class="string">"Athleticism"</tspan></text>
+
+      <text x="165" y="595">]</text>
+
+      <text x="165" y="663">curiosity <tspan class="operator">=</tspan> <tspan class="name">float</tspan>(<tspan class="string">"inf"</tspan>)</text>
+
+      <text x="165" y="697">philosophy <tspan class="operator">=</tspan> <tspan class="string">"Build with intention."</tspan></text>
+
+      <text x="165" y="765"><tspan class="keyword">def</tspan> <tspan class="name">evolve</tspan>(self):</text>
+
+      <text x="220" y="799"><tspan class="keyword">return</tspan> [<tspan class="string">"Explore"</tspan>, <tspan class="string">"Build"</tspan>, <tspan class="string">"Refine"</tspan>]</text>
+
+      <text x="110" y="867">me <tspan class="operator">=</tspan> <tspan class="name">Soumit</tspan>()</text>
+
+      <text x="110" y="901">me.evolve()</text>
+
+    </g>
+
+    <!-- Luminous animated cursor -->
+
+    <g class="cursor">
+      <rect x="250" y="880" width="9" height="27"
+            rx="2" fill="#BDD0B9" opacity=".8"
+            filter="url(#glow)"/>
+      <rect x="250" y="880" width="3" height="27"
+            rx="1" fill="#BDD0B9"/>
+    </g>
+
+    <!-- Editor status bar -->
+
+    <path d="M18 930 H982"
+          stroke="url(#divider)" stroke-width="1.2"/>
+
+    <g class="indicator">
+      <circle cx="53" cy="960" r="11"
+              fill="#BDD0B9" opacity=".6"
+              filter="url(#glow)"/>
+      <circle cx="53" cy="960" r="6"
+              fill="url(#pearl)"/>
+    </g>
+
+    <text x="76" y="966"
+          font-family="Consolas, monospace"
+          font-size="15" letter-spacing="2"
+          fill="#BDD0B9">CONTINUOUSLY EVOLVING</text>
+
+    <text x="947" y="966"
+          text-anchor="end"
+          font-family="Consolas, monospace"
+          font-size="14" letter-spacing="2"
+          fill="#A3A3A3">PYTHON / SM</text>
+
+  </g>
+
+</svg>
