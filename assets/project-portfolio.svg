@@ -1,0 +1,439 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="320"
+     viewBox="0 0 1000 320"
+     role="img" aria-labelledby="title desc">
+
+  <title id="title">SM Personal Portfolio — Selected Work</title>
+  <desc id="desc">
+    A luminous floating glass workspace representing the
+    personal digital identity of Soumit Manna.
+  </desc>
+
+  <style>
+    .floating {
+      animation: float 7s ease-in-out infinite;
+    }
+
+    .shadow {
+      transform-origin: 0px 111px;
+      animation: shadow 7s ease-in-out infinite;
+    }
+
+    .pulse {
+      animation: breathe 5s ease-in-out infinite;
+    }
+
+    .signal {
+      stroke-dasharray: 15 85;
+      animation: flow 7s linear infinite;
+    }
+
+    .sweep {
+      animation: sweep 10s ease-in-out infinite;
+    }
+
+    .ambient {
+      animation: ambientLight 12s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% {
+        transform: translateY(0);
+      }
+      50% {
+        transform: translateY(-9px);
+      }
+    }
+
+    @keyframes shadow {
+      0%, 100% {
+        transform: scaleX(1);
+        opacity: .18;
+      }
+      50% {
+        transform: scaleX(.83);
+        opacity: .08;
+      }
+    }
+
+    @keyframes breathe {
+      0%, 100% { opacity: 1; }
+      50% { opacity: .45; }
+    }
+
+    @keyframes flow {
+      to { stroke-dashoffset: -100; }
+    }
+
+    @keyframes sweep {
+      0%, 15% {
+        transform: translateX(0);
+      }
+      75%, 100% {
+        transform: translateX(340px);
+      }
+    }
+
+    @keyframes ambientLight {
+      0%, 100% { opacity: .7; }
+      50% { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .floating, .shadow, .pulse,
+      .signal, .sweep, .ambient {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <defs>
+
+    <!-- Signature carbon surface -->
+
+    <linearGradient id="surface"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101113"/>
+      <stop offset="48%" stop-color="#131715"/>
+      <stop offset="100%" stop-color="#1D2821"/>
+    </linearGradient>
+
+    <!-- Signature luminous glass material -->
+
+    <radialGradient id="glass"
+                    cx="22%" cy="15%" r="95%">
+      <stop offset="0%" stop-color="#C6D9BE"/>
+      <stop offset="22%" stop-color="#829782"/>
+      <stop offset="48%" stop-color="#405744"/>
+      <stop offset="75%" stop-color="#19271E"/>
+      <stop offset="90%" stop-color="#354D3B"/>
+      <stop offset="100%" stop-color="#9DB39A"/>
+    </radialGradient>
+
+    <!-- Ambient sage illumination -->
+
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#BDD0B9"
+            stop-opacity=".28"/>
+      <stop offset="50%" stop-color="#BDD0B9"
+            stop-opacity=".08"/>
+      <stop offset="100%" stop-color="#BDD0B9"
+            stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Editorial card border -->
+
+    <linearGradient id="border"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#516152"/>
+      <stop offset="35%" stop-color="#353638"/>
+      <stop offset="70%" stop-color="#4B5B4B"/>
+      <stop offset="100%" stop-color="#A3B4A4"/>
+    </linearGradient>
+
+    <!-- Signature travelling light -->
+
+    <linearGradient id="light">
+      <stop offset="0%" stop-color="#BDD0B9"
+            stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E5F0DF"/>
+      <stop offset="100%" stop-color="#BDD0B9"
+            stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Luminous diffusion filters -->
+
+    <filter id="glow"
+            x="-150%" y="-150%"
+            width="400%" height="400%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
+    <filter id="soft"
+            x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+
+    <!-- Card boundaries -->
+
+    <clipPath id="frame">
+      <rect x="14" y="14"
+            width="972" height="292" rx="18"/>
+    </clipPath>
+
+    <!-- Glass window boundaries -->
+
+    <clipPath id="window">
+      <rect x="-108" y="-68"
+            width="216" height="142" rx="12"/>
+    </clipPath>
+
+  </defs>
+
+  <!-- Main project card -->
+
+  <rect width="1000" height="320"
+        rx="20" fill="#101113"/>
+
+  <rect x="14" y="14"
+        width="972" height="292" rx="18"
+        fill="url(#surface)"
+        stroke="url(#border)"
+        stroke-width="1.4"/>
+
+  <g clip-path="url(#frame)">
+
+    <!-- Ambient illumination -->
+
+    <ellipse class="ambient"
+             cx="745" cy="160"
+             rx="240" ry="145"
+             fill="url(#halo)"/>
+
+    <!-- Project metadata -->
+
+    <g font-family="Consolas, 'Courier New', monospace"
+       fill="#BDD0B9" letter-spacing="1.4">
+
+      <text x="36" y="46" font-size="11">
+        05 / DESIGN / PERSONAL BRAND
+      </text>
+
+      <text x="914" y="46"
+            text-anchor="end" font-size="11">
+        SELECTED WORK
+      </text>
+
+      <text x="36" y="224"
+            font-size="13" letter-spacing="1">
+        DESIGN · WEB · PERSONAL BRAND
+      </text>
+
+      <text x="36" y="272"
+            font-size="11"
+            letter-spacing="1"
+            fill="#8C958D">
+        BUILT WITH INTENTION.
+      </text>
+
+    </g>
+
+    <!-- Project title -->
+
+    <text x="36" y="110"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="40" font-weight="700"
+          fill="#F0F0ED">SM — Personal Portfolio</text>
+
+    <!-- Project description -->
+
+    <g font-family="Arial, Helvetica, sans-serif"
+       font-size="18" fill="#B3BAB2">
+
+      <text x="36" y="145">
+        An evolving digital identity connecting
+      </text>
+
+      <text x="36" y="171">
+        engineering, design and creative expression.
+      </text>
+
+    </g>
+
+    <!-- Bottom signature light -->
+
+    <path class="pulse"
+          d="M332 282 H578"
+          stroke="url(#light)"
+          stroke-width="1.6"
+          opacity=".8"/>
+
+    <!-- Luminous Glass Workspace -->
+
+    <g transform="translate(745 160)">
+
+      <!-- Ambient depth -->
+
+      <circle r="140" fill="url(#halo)"/>
+
+      <!-- Responsive levitation shadow -->
+
+      <ellipse class="shadow"
+               cy="111" rx="103" ry="12"
+               fill="#BDD0B9"
+               opacity=".18"
+               filter="url(#soft)"/>
+
+      <!-- Floating workspace -->
+
+      <g class="floating">
+
+        <g transform="rotate(-8)">
+
+          <!-- Rear glass layer -->
+
+          <rect x="-92" y="-87"
+                width="216" height="142"
+                rx="12"
+                fill="#203027"
+                fill-opacity=".6"
+                stroke="#BDD0B9"
+                stroke-opacity=".28"/>
+
+          <!-- Middle glass layer -->
+
+          <rect x="-100" y="-77"
+                width="216" height="142"
+                rx="12"
+                fill="url(#glass)"
+                fill-opacity=".4"
+                stroke="#BDD0B9"
+                stroke-opacity=".5"/>
+
+          <!-- Main glass ambient glow -->
+
+          <rect x="-109" y="-69"
+                width="218" height="144"
+                rx="13"
+                fill="#BDD0B9"
+                opacity=".24"
+                filter="url(#soft)"/>
+
+          <!-- Primary glass window -->
+
+          <rect x="-108" y="-68"
+                width="216" height="142"
+                rx="12"
+                fill="url(#glass)"
+                stroke="#BDD0B9"
+                stroke-width="1.5"/>
+
+          <!-- Recessed digital workspace -->
+
+          <rect x="-101" y="-61"
+                width="202" height="128"
+                rx="7"
+                fill="#121915"
+                fill-opacity=".93"/>
+
+          <!-- Browser title bar -->
+
+          <path d="M-101 -40 H101"
+                stroke="#BDD0B9"
+                stroke-opacity=".25"/>
+
+          <!-- Luminous browser controls -->
+
+          <circle cx="-90" cy="-50" r="5"
+                  fill="#BDD0B9"
+                  filter="url(#glow)"
+                  opacity=".7"/>
+
+          <circle cx="-90" cy="-50" r="2.3"
+                  fill="#BDD0B9"/>
+
+          <circle cx="-81" cy="-50" r="2.3"
+                  fill="#718773"/>
+
+          <circle cx="-72" cy="-50" r="2.3"
+                  fill="#415344"/>
+
+          <text x="88" y="-47"
+                text-anchor="end"
+                font-family="Consolas, monospace"
+                font-size="7"
+                letter-spacing="1.3"
+                fill="#BDD0B9">
+            SM / WORKSPACE
+          </text>
+
+          <!-- Signature typography -->
+
+          <text x="0" y="17"
+                text-anchor="middle"
+                font-size="55"
+                font-weight="700"
+                font-family="Arial, Helvetica, sans-serif"
+                fill="#F0F0ED">SM</text>
+
+          <text x="0" y="35"
+                text-anchor="middle"
+                font-size="7"
+                font-family="Consolas, monospace"
+                letter-spacing="1.8"
+                fill="#BDD0B9">
+            DIGITAL IDENTITY
+          </text>
+
+          <!-- Travelling interface signal -->
+
+          <path d="M-76 49 H76"
+                stroke="#BDD0B9"
+                stroke-opacity=".19"/>
+
+          <path class="signal"
+                pathLength="100"
+                d="M-76 49 H76"
+                stroke="#BDD0B9"
+                stroke-width="1.6"
+                stroke-linecap="round"/>
+
+          <!-- Animated glass reflection -->
+
+          <g clip-path="url(#window)">
+
+            <path class="sweep"
+                  d="M-150 -100
+                     L-80 -100
+                     L-10 100
+                     L-80 100 Z"
+                  fill="#DCEBD6"
+                  opacity=".055"/>
+
+          </g>
+
+          <!-- Upper glass-edge reflection -->
+
+          <path d="M-105 21 V-53
+                   Q-105 -65 -93 -65 H18"
+                stroke="#DCEBD6"
+                stroke-opacity=".7"
+                fill="none"
+                stroke-width="1.3"/>
+
+          <!-- Lower luminous glass edge -->
+
+          <path d="M105 16 V58
+                   Q105 71 92 71 H15"
+                stroke="#BDD0B9"
+                stroke-width="5"
+                filter="url(#glow)"
+                fill="none"
+                opacity=".8"/>
+
+        </g>
+
+      </g>
+
+      <!-- Signature breathing pearl -->
+
+      <g class="pulse">
+
+        <circle cx="125" cy="-79"
+                r="9" fill="#BDD0B9"
+                filter="url(#glow)"
+                opacity=".7"/>
+
+        <circle cx="125" cy="-79"
+                r="3" fill="#E5F0DF"/>
+
+      </g>
+
+    </g>
+
+  </g>
+
+</svg>
