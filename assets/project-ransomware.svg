@@ -1,0 +1,418 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="320"
+     viewBox="0 0 1000 320"
+     role="img" aria-labelledby="title desc">
+
+  <title id="title">Ransomware Detection — Selected Work</title>
+  <desc id="desc">
+    A luminous glass shield representing defensive cybersecurity
+    and machine learning research for early ransomware detection.
+  </desc>
+
+  <style>
+    .outer-ring {
+      transform-origin: 0px 0px;
+      animation: rotate 28s linear infinite;
+    }
+
+    .inner-ring {
+      transform-origin: 0px 0px;
+      animation: rotate 19s linear infinite reverse;
+    }
+
+    .scan {
+      animation: scan 6s ease-in-out infinite;
+    }
+
+    .pearl, .check {
+      animation: breathe 5s ease-in-out infinite;
+    }
+
+    .ambient {
+      animation: ambientLight 12s ease-in-out infinite;
+    }
+
+    .bottom-light {
+      animation: breathe 7s ease-in-out infinite;
+    }
+
+    @keyframes rotate {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    @keyframes scan {
+      0%, 100% {
+        transform: translateY(-65px);
+        opacity: .3;
+      }
+      50% {
+        transform: translateY(65px);
+        opacity: .95;
+      }
+    }
+
+    @keyframes breathe {
+      0%, 100% { opacity: 1; }
+      50% { opacity: .65; }
+    }
+
+    @keyframes ambientLight {
+      0%, 100% { opacity: .7; }
+      50% { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .outer-ring, .inner-ring, .scan,
+      .pearl, .check, .ambient, .bottom-light {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <defs>
+
+    <!-- Signature carbon surface -->
+
+    <linearGradient id="surface"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101113"/>
+      <stop offset="48%" stop-color="#131715"/>
+      <stop offset="100%" stop-color="#1D2821"/>
+    </linearGradient>
+
+    <!-- Luminous glass material -->
+
+    <radialGradient id="glass"
+                    cx="25%" cy="18%" r="95%">
+      <stop offset="0%" stop-color="#C6D9BE"/>
+      <stop offset="22%" stop-color="#829782"/>
+      <stop offset="48%" stop-color="#405744"/>
+      <stop offset="75%" stop-color="#19271E"/>
+      <stop offset="90%" stop-color="#354D3B"/>
+      <stop offset="100%" stop-color="#9DB39A"/>
+    </radialGradient>
+
+    <!-- Ambient sage illumination -->
+
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#BDD0B9"
+            stop-opacity=".24"/>
+      <stop offset="55%" stop-color="#BDD0B9"
+            stop-opacity=".08"/>
+      <stop offset="100%" stop-color="#BDD0B9"
+            stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Editorial card border -->
+
+    <linearGradient id="border"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#516152"/>
+      <stop offset="35%" stop-color="#353638"/>
+      <stop offset="70%" stop-color="#4B5B4B"/>
+      <stop offset="100%" stop-color="#A3B4A4"/>
+    </linearGradient>
+
+    <!-- Signature light trace -->
+
+    <linearGradient id="light">
+      <stop offset="0%" stop-color="#BDD0B9"
+            stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E5F0DF"/>
+      <stop offset="100%" stop-color="#BDD0B9"
+            stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Soft luminous effects -->
+
+    <filter id="glow"
+            x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
+    <filter id="soft"
+            x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="13"/>
+    </filter>
+
+    <!-- Card clipping boundary -->
+
+    <clipPath id="frame">
+      <rect x="14" y="14"
+            width="972" height="292" rx="18"/>
+    </clipPath>
+
+    <!-- Shield clipping boundary -->
+
+    <clipPath id="shield">
+      <path d="M0 -91
+               L72 -64
+               V-3
+               Q72 59 0 98
+               Q-72 59 -72 -3
+               V-64Z"/>
+    </clipPath>
+
+  </defs>
+
+  <!-- Main card -->
+
+  <rect width="1000" height="320"
+        rx="20" fill="#101113"/>
+
+  <rect x="14" y="14"
+        width="972" height="292" rx="18"
+        fill="url(#surface)"
+        stroke="url(#border)"
+        stroke-width="1.4"/>
+
+  <g clip-path="url(#frame)">
+
+    <!-- Ambient illumination -->
+
+    <ellipse class="ambient"
+             cx="745" cy="160"
+             rx="240" ry="145"
+             fill="url(#halo)"/>
+
+    <!-- Project metadata -->
+
+    <g font-family="Consolas, 'Courier New', monospace"
+       fill="#BDD0B9" letter-spacing="1.4">
+
+      <text x="36" y="46" font-size="11">
+        03 / DEFENSIVE CYBERSECURITY
+      </text>
+
+      <text x="914" y="46"
+            font-size="11" text-anchor="end">
+        SELECTED WORK
+      </text>
+
+      <text x="36" y="224"
+            font-size="13" letter-spacing="1">
+        PYTHON · SCIKIT-LEARN · FLASK
+      </text>
+
+      <text x="36" y="272"
+            font-size="11"
+            fill="#8C958D" letter-spacing="1">
+        BUILT WITH INTENTION.
+      </text>
+
+    </g>
+
+    <!-- Project title -->
+
+    <text x="36" y="110"
+          font-family="Arial, Helvetica, sans-serif"
+          font-weight="700"
+          font-size="40"
+          fill="#F0F0ED">Ransomware Detection</text>
+
+    <!-- Project description -->
+
+    <g font-family="Arial, Helvetica, sans-serif"
+       font-size="18" fill="#B3BAB2">
+
+      <text x="36" y="145">
+        Behavioral machine learning for early
+      </text>
+
+      <text x="36" y="171">
+        ransomware identification.
+      </text>
+
+    </g>
+
+    <!-- Repository arrow -->
+
+    <text x="948" y="92"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="24"
+          fill="#BDD0B9"
+          text-anchor="end">↗</text>
+
+    <!-- Bottom signature trace -->
+
+    <path class="bottom-light"
+          d="M332 282 H578"
+          stroke="url(#light)"
+          stroke-width="1.6"
+          opacity=".65"/>
+
+    <!-- Luminous Glass Shield -->
+
+    <g transform="translate(745 160)">
+
+      <!-- Ambient depth -->
+
+      <circle r="135" fill="url(#halo)"/>
+
+      <circle r="124"
+              stroke="#BDD0B9"
+              stroke-opacity=".13"
+              fill="none"/>
+
+      <circle r="108"
+              stroke="#BDD0B9"
+              stroke-opacity=".16"
+              fill="none"/>
+
+      <!-- Outer rotating security ring -->
+
+      <g class="outer-ring"
+         fill="none" stroke="#BDD0B9">
+
+        <circle r="122"
+                stroke-dasharray="2 9"
+                opacity=".35"/>
+
+        <path d="M-122 0
+                 A122 122 0 0 1 -80 -92"
+              stroke-width="2"
+              stroke-linecap="round"
+              opacity=".8"/>
+
+        <circle cx="-80" cy="-92" r="7"
+                fill="#BDD0B9"
+                opacity=".6"
+                filter="url(#glow)"/>
+
+        <circle cx="-80" cy="-92" r="3"
+                fill="#BDD0B9"/>
+
+      </g>
+
+      <!-- Inner rotating security ring -->
+
+      <g class="inner-ring"
+         fill="none" stroke="#BDD0B9">
+
+        <circle r="108"
+                stroke-dasharray="36 150"
+                stroke-opacity=".5"/>
+
+        <path d="M108 0
+                 A108 108 0 0 1 85 66"
+              stroke-width="2.5"
+              stroke-linecap="round"
+              stroke-opacity=".9"/>
+
+      </g>
+
+      <!-- Shield ambient glow -->
+
+      <path d="M0 -91
+               L72 -64
+               V-3
+               Q72 59 0 98
+               Q-72 59 -72 -3
+               V-64Z"
+            fill="#BDD0B9"
+            opacity=".18"
+            filter="url(#soft)"/>
+
+      <!-- Outer glass shield -->
+
+      <path d="M0 -91
+               L72 -64
+               V-3
+               Q72 59 0 98
+               Q-72 59 -72 -3
+               V-64Z"
+            fill="url(#glass)"
+            stroke="#BDD0B9"
+            stroke-width="1.6"/>
+
+      <!-- Inner recessed glass surface -->
+
+      <path d="M0 -79
+               L61 -56
+               V-3
+               Q61 48 0 85
+               Q-61 48 -61 -3
+               V-56Z"
+            fill="#101913"
+            fill-opacity=".52"
+            stroke="#BDD0B9"
+            stroke-opacity=".35"/>
+
+      <!-- Glass reflections and scanning light -->
+
+      <g clip-path="url(#shield)">
+
+        <ellipse cx="-45" cy="-65"
+                 rx="40" ry="12"
+                 transform="rotate(-23 -45 -65)"
+                 fill="#E8F3E2"
+                 opacity=".65"
+                 filter="url(#glow)"/>
+
+        <path d="M67 4 Q61 54 0 88"
+              fill="none"
+              stroke="#C9DDC3"
+              stroke-width="8"
+              opacity=".55"
+              filter="url(#glow)"/>
+
+        <!-- Animated scanning beam -->
+
+        <g class="scan">
+
+          <rect x="-72" y="-4"
+                width="144" height="8"
+                fill="url(#light)"
+                opacity=".28"
+                filter="url(#glow)"/>
+
+          <path d="M-72 0 H72"
+                stroke="url(#light)"
+                stroke-width="1.4"/>
+
+        </g>
+
+      </g>
+
+      <!-- Illuminated security checkmark -->
+
+      <g class="check"
+         fill="none"
+         stroke="#DCEBD6"
+         stroke-linecap="round"
+         stroke-linejoin="round">
+
+        <path d="M-31 0 L-9 23 L35 -25"
+              stroke-width="9"
+              filter="url(#glow)"
+              opacity=".55"/>
+
+        <path d="M-31 0 L-9 23 L35 -25"
+              stroke-width="5"/>
+
+      </g>
+
+      <!-- Luminous pearl indicator -->
+
+      <g class="pearl">
+
+        <circle cx="0" cy="-91" r="9"
+                fill="#BDD0B9"
+                filter="url(#glow)"
+                opacity=".7"/>
+
+        <circle cx="0" cy="-91" r="3.2"
+                fill="#F0F0ED"/>
+
+      </g>
+
+    </g>
+
+  </g>
+
+</svg>
