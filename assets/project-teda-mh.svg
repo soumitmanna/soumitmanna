@@ -1,0 +1,313 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="320"
+     viewBox="0 0 1000 320"
+     role="img" aria-labelledby="title desc">
+
+  <title id="title">TEDA-MH — Selected Work Card</title>
+  <desc id="desc">
+    A luminous project card for TEDA-MH, an AI and research project
+    focused on emotion-aware machine learning for mental health detection.
+  </desc>
+
+  <style>
+    .meta {
+      font-family: Consolas, "Courier New", monospace;
+      letter-spacing: 1.4px;
+      fill: #BDD0B9;
+    }
+
+    .heading {
+      font-family: Arial, Helvetica, sans-serif;
+      fill: #F0F0ED;
+      font-weight: 700;
+    }
+
+    .body {
+      font-family: Arial, Helvetica, sans-serif;
+      fill: #B3BAB2;
+    }
+
+    .stack {
+      font-family: Consolas, "Courier New", monospace;
+      fill: #BDD0B9;
+      letter-spacing: 1px;
+    }
+
+    .subtle {
+      fill: #8C958D;
+      font-family: Consolas, "Courier New", monospace;
+      letter-spacing: 1px;
+    }
+
+    .pulseA {
+      animation: pulseA 5.2s ease-in-out infinite;
+    }
+
+    .pulseB {
+      animation: pulseB 6.1s ease-in-out infinite;
+    }
+
+    .pulseC {
+      animation: pulseC 4.8s ease-in-out infinite;
+    }
+
+    .breathe {
+      animation: breathe 6.4s ease-in-out infinite;
+    }
+
+    .signal {
+      stroke-dasharray: 10 110;
+      animation: travel 5.8s linear infinite;
+    }
+
+    .signal2 {
+      stroke-dasharray: 12 118;
+      animation: travel 7s linear infinite reverse;
+    }
+
+    .signal3 {
+      stroke-dasharray: 8 105;
+      animation: travel 6.3s linear infinite;
+    }
+
+    .haloShift {
+      animation: haloShift 10s ease-in-out infinite;
+    }
+
+    @keyframes pulseA {
+      0%,100% { opacity: .55; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.18); }
+    }
+
+    @keyframes pulseB {
+      0%,100% { opacity: .45; transform: scale(1); }
+      50% { opacity: .95; transform: scale(1.12); }
+    }
+
+    @keyframes pulseC {
+      0%,100% { opacity: .5; transform: scale(1); }
+      50% { opacity: .85; transform: scale(1.22); }
+    }
+
+    @keyframes breathe {
+      0%,100% { opacity: .75; }
+      50% { opacity: .35; }
+    }
+
+    @keyframes travel {
+      to { stroke-dashoffset: -120; }
+    }
+
+    @keyframes haloShift {
+      0%,100% { opacity: .18; }
+      50% { opacity: .3; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pulseA, .pulseB, .pulseC, .breathe, .signal, .signal2, .signal3, .haloShift {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <defs>
+    <linearGradient id="surface" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101113"/>
+      <stop offset="48%" stop-color="#131715"/>
+      <stop offset="100%" stop-color="#1D2821"/>
+    </linearGradient>
+
+    <radialGradient id="ambientGlow" cx="88%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#BDD0B9" stop-opacity=".16"/>
+      <stop offset="45%" stop-color="#7F9180" stop-opacity=".08"/>
+      <stop offset="100%" stop-color="#BDD0B9" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#516152"/>
+      <stop offset="35%" stop-color="#353638"/>
+      <stop offset="70%" stop-color="#4B5B4B"/>
+      <stop offset="100%" stop-color="#A3B4A4"/>
+    </linearGradient>
+
+    <radialGradient id="nodeGlow">
+      <stop offset="0%" stop-color="#F0F0ED" stop-opacity=".95"/>
+      <stop offset="45%" stop-color="#BDD0B9" stop-opacity=".8"/>
+      <stop offset="100%" stop-color="#BDD0B9" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="nodeCore" cx="30%" cy="25%" r="80%">
+      <stop offset="0%" stop-color="#F0F0ED"/>
+      <stop offset="55%" stop-color="#D0E0CA"/>
+      <stop offset="100%" stop-color="#7F9180"/>
+    </radialGradient>
+
+    <linearGradient id="lineGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#BDD0B9" stop-opacity=".15"/>
+      <stop offset="50%" stop-color="#BDD0B9" stop-opacity=".55"/>
+      <stop offset="100%" stop-color="#BDD0B9" stop-opacity=".15"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
+    <filter id="bigGlow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="22"/>
+    </filter>
+
+    <clipPath id="frameClip">
+      <rect x="14" y="14" width="972" height="292" rx="18"/>
+    </clipPath>
+  </defs>
+
+  <!-- Card -->
+  <rect width="1000" height="320" rx="20" fill="#101113"/>
+  <rect x="14" y="14" width="972" height="292" rx="18"
+        fill="url(#surface)"
+        stroke="url(#border)"
+        stroke-width="1.4"/>
+
+  <g clip-path="url(#frameClip)">
+    <ellipse class="haloShift" cx="840" cy="165" rx="290" ry="170"
+             fill="url(#ambientGlow)"/>
+
+    <!-- Header -->
+    <text x="36" y="46" class="meta" font-size="11">01 / AI / RESEARCH</text>
+    <text x="914" y="46" text-anchor="end" class="meta" font-size="11">SELECTED WORK</text>
+
+    <!-- Content Left -->
+    <text x="36" y="110" class="heading" font-size="40">TEDA-MH</text>
+
+    <text x="36" y="145" class="body" font-size="18">
+      Emotion-aware machine learning research
+    </text>
+    <text x="36" y="171" class="body" font-size="18">
+      for mental health detection.
+    </text>
+
+    <text x="36" y="224" class="stack" font-size="13">
+      PYTHON · PYTORCH · ROBERTA · CUDA
+    </text>
+
+    <text x="36" y="272" class="subtle" font-size="11">
+      BUILT WITH INTENTION.
+    </text>
+
+    <!-- Arrow -->
+    <text x="948" y="92"
+          text-anchor="end"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="24"
+          fill="#BDD0B9">↗</text>
+
+    <!-- Bottom light line -->
+    <path d="M332 282 H578"
+          stroke="url(#lineGlow)"
+          stroke-width="1.6"
+          opacity=".8"/>
+
+    <!-- Visual Right -->
+    <g transform="translate(710 160)">
+      <!-- atmosphere -->
+      <circle cx="0" cy="0" r="110" fill="#BDD0B9" opacity=".05" filter="url(#bigGlow)"/>
+      <circle cx="0" cy="0" r="130" fill="none" stroke="#BDD0B9" stroke-opacity=".08"/>
+      <circle cx="0" cy="0" r="94" fill="none" stroke="#BDD0B9" stroke-opacity=".09"/>
+
+      <!-- network lines -->
+      <g fill="none" stroke="url(#lineGlow)" stroke-width="1.2">
+        <path d="M-66 -56 L-8 -92"/>
+        <path d="M-66 -56 L-10 -24"/>
+        <path d="M-66 -56 L-12 44"/>
+
+        <path d="M-58 4 L-10 -24"/>
+        <path d="M-58 4 L-12 44"/>
+
+        <path d="M-62 62 L-12 44"/>
+
+        <path d="M-8 -92 L54 -52"/>
+        <path d="M-10 -24 L54 -52"/>
+        <path d="M-10 -24 L66 10"/>
+        <path d="M-12 44 L66 10"/>
+        <path d="M-12 44 L56 66"/>
+
+        <path d="M54 -52 L98 -4"/>
+        <path d="M66 10 L98 -4"/>
+        <path d="M56 66 L98 -4"/>
+      </g>
+
+      <!-- travelling signals -->
+      <g fill="none" stroke="#E2EEDD" stroke-linecap="round">
+        <path class="signal" d="M-66 -56 L-10 -24" stroke-width="2"/>
+        <path class="signal2" d="M-10 -24 L66 10" stroke-width="2"/>
+        <path class="signal3" d="M54 -52 L98 -4" stroke-width="2"/>
+        <path class="signal2" d="M-12 44 L56 66" stroke-width="2"/>
+      </g>
+
+      <!-- nodes -->
+      <g transform="translate(-66 -56)">
+        <circle class="pulseA" r="18" fill="url(#nodeGlow)"/>
+        <circle r="7.5" fill="url(#nodeCore)"/>
+      </g>
+
+      <g transform="translate(-58 4)">
+        <circle class="pulseB" r="15" fill="url(#nodeGlow)"/>
+        <circle r="6.5" fill="url(#nodeCore)"/>
+      </g>
+
+      <g transform="translate(-62 62)">
+        <circle class="pulseC" r="16" fill="url(#nodeGlow)"/>
+        <circle r="7" fill="url(#nodeCore)"/>
+      </g>
+
+      <g transform="translate(-8 -92)">
+        <circle class="pulseB" r="16" fill="url(#nodeGlow)"/>
+        <circle r="7" fill="url(#nodeCore)"/>
+      </g>
+
+      <g transform="translate(-10 -24)">
+        <circle class="pulseA" r="20" fill="url(#nodeGlow)"/>
+        <circle r="8.5" fill="url(#nodeCore)"/>
+      </g>
+
+      <g transform="translate(-12 44)">
+        <circle class="pulseB" r="18" fill="url(#nodeGlow)"/>
+        <circle r="7.5" fill="url(#nodeCore)"/>
+      </g>
+
+      <g transform="translate(54 -52)">
+        <circle class="pulseC" r="18" fill="url(#nodeGlow)"/>
+        <circle r="7.5" fill="url(#nodeCore)"/>
+      </g>
+
+      <g transform="translate(66 10)">
+        <circle class="pulseA" r="20" fill="url(#nodeGlow)"/>
+        <circle r="8.5" fill="url(#nodeCore)"/>
+      </g>
+
+      <g transform="translate(56 66)">
+        <circle class="pulseB" r="17" fill="url(#nodeGlow)"/>
+        <circle r="7" fill="url(#nodeCore)"/>
+      </g>
+
+      <g transform="translate(98 -4)">
+        <circle class="pulseC" r="21" fill="url(#nodeGlow)"/>
+        <circle r="9" fill="url(#nodeCore)"/>
+      </g>
+
+      <!-- center label -->
+      <g class="breathe">
+        <rect x="-55" y="-20" width="110" height="40" rx="20"
+              fill="#172019"
+              stroke="#A3B4A4"
+              stroke-opacity=".75"/>
+        <text x="0" y="7"
+              text-anchor="middle"
+              font-family="Consolas, monospace"
+              font-size="14"
+              letter-spacing="1px"
+              fill="#F0F0ED">AFFECTIVE AI</text>
+      </g>
+    </g>
+  </g>
+</svg>
