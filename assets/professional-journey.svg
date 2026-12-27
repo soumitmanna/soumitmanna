@@ -1,0 +1,683 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1000" height="1130"
+     viewBox="0 0 1000 1130"
+     role="img" aria-labelledby="title desc">
+
+  <title id="title">SM — Professional Journey</title>
+  <desc id="desc">
+    A luminous professional experience timeline featuring
+    research, defensive cybersecurity and creative leadership.
+  </desc>
+
+  <style>
+    .heading {
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 700;
+      fill: #F0F0ED;
+    }
+
+    .meta {
+      font-family: Consolas, 'Courier New', monospace;
+      fill: #BDD0B9;
+      letter-spacing: 1.7px;
+    }
+
+    .body {
+      font-family: Arial, Helvetica, sans-serif;
+      fill: #B3BAB2;
+    }
+
+    .role {
+      font-family: Arial, Helvetica, sans-serif;
+      fill: #BDD0B9;
+      font-size: 22px;
+    }
+
+    .floating {
+      animation: float 7s ease-in-out infinite;
+    }
+
+    .pulse {
+      animation: breathe 5s ease-in-out infinite;
+    }
+
+    .delay-one {
+      animation-delay: -1.6s;
+    }
+
+    .delay-two {
+      animation-delay: -3.2s;
+    }
+
+    .reflection {
+      animation: breathe 6s ease-in-out infinite;
+    }
+
+    .signal {
+      stroke-dasharray: 55 945;
+      animation: travel 9s linear infinite;
+    }
+
+    .ambient {
+      animation: ambientLight 12s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    @keyframes breathe {
+      0%, 100% { opacity: 1; }
+      50% { opacity: .45; }
+    }
+
+    @keyframes travel {
+      to { stroke-dashoffset: -1000; }
+    }
+
+    @keyframes ambientLight {
+      0%, 100% { opacity: .65; }
+      50% { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .floating, .pulse, .reflection,
+      .signal, .ambient {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <defs>
+
+    <!-- Signature carbon surface -->
+
+    <linearGradient id="surface"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101113"/>
+      <stop offset="60%" stop-color="#131715"/>
+      <stop offset="100%" stop-color="#202D23"/>
+    </linearGradient>
+
+    <!-- Experience card material -->
+
+    <linearGradient id="panel"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151817"/>
+      <stop offset="60%" stop-color="#19231C"/>
+      <stop offset="100%" stop-color="#293B2E"/>
+    </linearGradient>
+
+    <!-- Luminous glass -->
+
+    <radialGradient id="glass"
+                    cx="22%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#C6D9BE"/>
+      <stop offset="22%" stop-color="#829782"/>
+      <stop offset="45%" stop-color="#405744"/>
+      <stop offset="72%" stop-color="#19271E"/>
+      <stop offset="90%" stop-color="#354D3B"/>
+      <stop offset="100%" stop-color="#9DB39A"/>
+    </radialGradient>
+
+    <!-- Ambient sage illumination -->
+
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#BDD0B9"
+            stop-opacity=".28"/>
+      <stop offset="50%" stop-color="#BDD0B9"
+            stop-opacity=".08"/>
+      <stop offset="100%" stop-color="#BDD0B9"
+            stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Luminous pearl -->
+
+    <radialGradient id="pearl"
+                    cx="30%" cy="25%" r="80%">
+      <stop offset="0%" stop-color="#F0F0ED"/>
+      <stop offset="50%" stop-color="#BDD0B9"/>
+      <stop offset="100%" stop-color="#718773"/>
+    </radialGradient>
+
+    <!-- Editorial border -->
+
+    <linearGradient id="border"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#738574"/>
+      <stop offset="35%" stop-color="#353638"/>
+      <stop offset="70%" stop-color="#465749"/>
+      <stop offset="100%" stop-color="#A3B4A4"/>
+    </linearGradient>
+
+    <!-- Signature light trace -->
+
+    <linearGradient id="light">
+      <stop offset="0%" stop-color="#BDD0B9"
+            stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E5F0DF"
+            stop-opacity=".9"/>
+      <stop offset="100%" stop-color="#BDD0B9"
+            stop-opacity="0"/>
+    </linearGradient>
+
+    <linearGradient id="timelineGradient"
+                    x1="0%" y1="0%"
+                    x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#BDD0B9"
+            stop-opacity=".1"/>
+      <stop offset="15%" stop-color="#829782"/>
+      <stop offset="85%" stop-color="#829782"/>
+      <stop offset="100%" stop-color="#BDD0B9"
+            stop-opacity=".1"/>
+    </linearGradient>
+
+    <!-- Light diffusion -->
+
+    <filter id="glow"
+            x="-150%" y="-150%"
+            width="400%" height="400%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+
+    <filter id="soft"
+            x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="14"/>
+    </filter>
+
+    <clipPath id="frame">
+      <rect x="18" y="18"
+            width="964" height="1094"
+            rx="22"/>
+    </clipPath>
+
+    <!-- Reusable glass instrument -->
+
+    <g id="instrument">
+
+      <rect x="-61" y="-57"
+            width="122" height="122" rx="24"
+            fill="#000000"
+            opacity=".35"
+            filter="url(#soft)"/>
+
+      <rect x="-58" y="-58"
+            width="116" height="116" rx="23"
+            fill="url(#glass)"
+            stroke="#BDD0B9"
+            stroke-width="1.5"/>
+
+      <rect x="-51" y="-51"
+            width="102" height="102" rx="17"
+            fill="#142018"
+            fill-opacity=".45"
+            stroke="#BDD0B9"
+            stroke-opacity=".22"/>
+
+      <path d="M-47 15 V-35
+               Q-47 -47 -35 -47 H18"
+            fill="none"
+            stroke="#E5F0DF"
+            stroke-width="1.6"
+            stroke-opacity=".7"/>
+
+      <path d="M49 10 V35
+               Q49 49 35 49 H-15"
+            fill="none"
+            stroke="#BDD0B9"
+            stroke-width="7"
+            opacity=".65"
+            filter="url(#glow)"/>
+
+    </g>
+
+    <!-- Reusable timeline node -->
+
+    <g id="milestoneNode">
+
+      <circle r="25"
+              fill="url(#halo)"/>
+
+      <circle r="15"
+              fill="none"
+              stroke="#BDD0B9"
+              stroke-opacity=".2"/>
+
+      <circle r="11"
+              fill="#BDD0B9"
+              opacity=".7"
+              filter="url(#glow)"/>
+
+      <circle r="7.5"
+              fill="url(#pearl)"
+              stroke="#DCEBD6"
+              stroke-width="1.2"/>
+
+    </g>
+
+  </defs>
+
+  <!-- Main workspace -->
+
+  <rect width="1000" height="1130"
+        rx="26" fill="#101113"/>
+
+  <rect x="18" y="18"
+        width="964" height="1094"
+        rx="22"
+        fill="url(#surface)"
+        stroke="url(#border)"
+        stroke-width="1.5"/>
+
+  <g clip-path="url(#frame)">
+
+    <!-- Ambient illumination -->
+
+    <ellipse class="ambient"
+             cx="950" cy="940"
+             rx="470" ry="520"
+             fill="url(#halo)"/>
+
+    <!-- Workspace header -->
+
+    <text x="45" y="61"
+          class="meta" font-size="15">
+      SM / PROFESSIONAL JOURNEY
+    </text>
+
+    <g class="pulse">
+      <circle cx="830" cy="55" r="10"
+              fill="#BDD0B9"
+              filter="url(#glow)"/>
+      <circle cx="830" cy="55" r="4"
+              fill="#E5F0DF"/>
+    </g>
+
+    <text x="950" y="61"
+          class="meta" font-size="12"
+          text-anchor="end">EVOLVING</text>
+
+    <path d="M18 86 H982"
+          stroke="#353638"/>
+
+    <!-- Introduction -->
+
+    <text x="45" y="145"
+          class="heading" font-size="43">
+      Experience with intention.
+    </text>
+
+    <text x="45" y="182"
+          class="body" font-size="19">
+      Learning through research, engineering and leadership.
+    </text>
+
+    <!-- Illuminated timeline -->
+
+    <path d="M69 235 V977"
+          fill="none"
+          stroke="url(#timelineGradient)"
+          stroke-width="1.5"/>
+
+    <path class="signal"
+          d="M69 235 V977"
+          pathLength="1000"
+          fill="none"
+          stroke="#BDD0B9"
+          stroke-width="7"
+          opacity=".65"
+          filter="url(#glow)"/>
+
+    <path class="signal"
+          d="M69 235 V977"
+          pathLength="1000"
+          fill="none"
+          stroke="#E5F0DF"
+          stroke-width="2.2"
+          stroke-linecap="round"/>
+
+    <!-- ================================= -->
+    <!-- 01 / APPLIED RESEARCH             -->
+    <!-- ================================= -->
+
+    <g transform="translate(0 220)">
+
+      <rect x="110" y="0"
+            width="844" height="245"
+            rx="18" fill="url(#panel)"
+            stroke="#526354"/>
+
+      <!-- Timeline milestone -->
+
+      <g transform="translate(69 40)">
+        <g class="pulse">
+          <use href="#milestoneNode"/>
+        </g>
+      </g>
+
+      <path d="M85 40 H110"
+            stroke="#BDD0B9"
+            stroke-opacity=".35"/>
+
+      <!-- Experience details -->
+
+      <text x="139" y="39"
+            class="meta" font-size="12">
+        01 / APPLIED RESEARCH
+      </text>
+
+      <text x="139" y="84"
+            class="heading" font-size="32">
+        IEM Research Foundation
+      </text>
+
+      <text x="139" y="116"
+            class="role">Research Intern</text>
+
+      <g class="body" font-size="18">
+
+        <text x="139" y="157">
+          Contributed to Project Chrysalis, exploring accessible
+        </text>
+
+        <text x="139" y="182">
+          AI and IoT-powered smart souvenir prototypes.
+        </text>
+
+      </g>
+
+      <text x="139" y="222"
+            class="meta" font-size="12">
+        AI RESEARCH · IOT · PROTOTYPING
+      </text>
+
+      <!-- Research orbit instrument -->
+
+      <g transform="translate(865 108)">
+
+        <g class="floating">
+
+          <use href="#instrument"/>
+
+          <g fill="none"
+             stroke="#DCEBD6"
+             stroke-width="1.6">
+
+            <ellipse rx="43" ry="17"/>
+
+            <ellipse rx="43" ry="17"
+                     transform="rotate(60)"/>
+
+            <ellipse rx="43" ry="17"
+                     transform="rotate(-60)"/>
+
+          </g>
+
+          <g class="pulse">
+
+            <circle r="17"
+                    fill="#BDD0B9"
+                    opacity=".45"
+                    filter="url(#glow)"/>
+
+            <circle r="8"
+                    fill="url(#pearl)"/>
+
+          </g>
+
+        </g>
+
+      </g>
+
+      <path class="reflection"
+            d="M555 244 H905"
+            stroke="url(#light)"
+            stroke-width="1.6"/>
+
+    </g>
+
+    <!-- ================================= -->
+    <!-- 02 / DEFENSIVE CYBERSECURITY       -->
+    <!-- ================================= -->
+
+    <g transform="translate(0 487)">
+
+      <rect x="110" y="0"
+            width="844" height="245"
+            rx="18" fill="url(#panel)"
+            stroke="#526354"/>
+
+      <!-- Timeline milestone -->
+
+      <g transform="translate(69 40)">
+        <g class="pulse delay-one">
+          <use href="#milestoneNode"/>
+        </g>
+      </g>
+
+      <path d="M85 40 H110"
+            stroke="#BDD0B9"
+            stroke-opacity=".35"/>
+
+      <!-- Experience details -->
+
+      <text x="139" y="39"
+            class="meta" font-size="12">
+        02 / DEFENSIVE CYBERSECURITY
+      </text>
+
+      <text x="139" y="84"
+            class="heading" font-size="32">
+        Acmegrade
+      </text>
+
+      <text x="139" y="116"
+            class="role">Ethical Hacking Intern</text>
+
+      <g class="body" font-size="18">
+
+        <text x="139" y="157">
+          Developed practical knowledge of digital security,
+        </text>
+
+        <text x="139" y="182">
+          threat analysis, networking and security testing.
+        </text>
+
+      </g>
+
+      <text x="139" y="222"
+            class="meta" font-size="12">
+        CYBERSECURITY · NETWORKING · SECURITY TESTING
+      </text>
+
+      <!-- Defensive security instrument -->
+
+      <g transform="translate(865 108)">
+
+        <g class="floating delay-one">
+
+          <use href="#instrument"/>
+
+          <path d="M0 -40 L34 -25 V1
+                   Q34 27 0 43
+                   Q-34 27 -34 1 V-25Z"
+                fill="#BDD0B9"
+                fill-opacity=".13"
+                stroke="#DCEBD6"
+                stroke-width="2"/>
+
+          <path d="M-18 0 L-5 14 L21 -14"
+                fill="none"
+                stroke="#BDD0B9"
+                stroke-width="8"
+                opacity=".6"
+                filter="url(#glow)"
+                stroke-linecap="round"
+                stroke-linejoin="round"/>
+
+          <path d="M-18 0 L-5 14 L21 -14"
+                fill="none"
+                stroke="#E5F0DF"
+                stroke-width="3.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"/>
+
+        </g>
+
+      </g>
+
+      <path class="reflection delay-one"
+            d="M555 244 H905"
+            stroke="url(#light)"
+            stroke-width="1.6"/>
+
+    </g>
+
+    <!-- ================================= -->
+    <!-- 03 / CREATIVE LEADERSHIP          -->
+    <!-- ================================= -->
+
+    <g transform="translate(0 754)">
+
+      <rect x="110" y="0"
+            width="844" height="245"
+            rx="18" fill="url(#panel)"
+            stroke="#526354"/>
+
+      <!-- Timeline milestone -->
+
+      <g transform="translate(69 40)">
+        <g class="pulse delay-two">
+          <use href="#milestoneNode"/>
+        </g>
+      </g>
+
+      <path d="M85 40 H110"
+            stroke="#BDD0B9"
+            stroke-opacity=".35"/>
+
+      <!-- Experience details -->
+
+      <text x="139" y="39"
+            class="meta" font-size="12">
+        03 / CREATIVE LEADERSHIP
+      </text>
+
+      <text x="139" y="84"
+            class="heading" font-size="32">
+        IEEE Computer Society
+      </text>
+
+      <text x="139" y="116"
+            class="role">
+        Graphics Lead · IEM Chapter
+      </text>
+
+      <g class="body" font-size="18">
+
+        <text x="139" y="157">
+          Mentored 50+ students, conducted workshops and
+        </text>
+
+        <text x="139" y="182">
+          contributed to visual communication and social media growth.
+        </text>
+
+      </g>
+
+      <text x="139" y="222"
+            class="meta" font-size="12">
+        VISUAL DESIGN · MENTORSHIP · LEADERSHIP
+      </text>
+
+      <!-- Creative leadership instrument -->
+
+      <g transform="translate(865 108)">
+
+        <g class="floating delay-two">
+
+          <use href="#instrument"/>
+
+          <path d="M0 -36 L40 -14
+                   L0 8 L-40 -14Z"
+                fill="#BDD0B9"
+                fill-opacity=".15"
+                stroke="#DCEBD6"
+                stroke-width="2"/>
+
+          <path d="M-40 1 L0 23 L40 1"
+                fill="none"
+                stroke="#DCEBD6"
+                stroke-width="2"
+                stroke-linejoin="round"/>
+
+          <path d="M-40 16 L0 38 L40 16"
+                fill="none"
+                stroke="#DCEBD6"
+                stroke-width="2"
+                stroke-linejoin="round"/>
+
+          <path class="pulse"
+                d="M0 -36 L40 -14
+                   L0 8 L-40 -14Z"
+                fill="#BDD0B9"
+                opacity=".25"
+                filter="url(#glow)"/>
+
+        </g>
+
+      </g>
+
+      <path class="reflection delay-two"
+            d="M555 244 H905"
+            stroke="url(#light)"
+            stroke-width="1.6"/>
+
+    </g>
+
+    <!-- Signature closing statement -->
+
+    <g class="pulse">
+
+      <circle cx="274" cy="1044"
+              r="11"
+              fill="#BDD0B9"
+              filter="url(#glow)"/>
+
+      <circle cx="274" cy="1044"
+              r="4" fill="#E5F0DF"/>
+
+    </g>
+
+    <text x="515" y="1049"
+          class="meta"
+          font-size="15"
+          text-anchor="middle">
+      EXPERIENCE BUILDS PERSPECTIVE.
+    </text>
+
+    <path d="M18 1071 H982"
+          stroke="#353638"/>
+
+    <!-- Workspace footer -->
+
+    <text x="45" y="1096"
+          class="meta" font-size="11">
+      RESEARCH / ENGINEERING / LEADERSHIP
+    </text>
+
+    <text x="950" y="1096"
+          class="meta" font-size="11"
+          text-anchor="end">
+      SM / JOURNEY
+    </text>
+
+  </g>
+
+</svg>
