@@ -1,0 +1,599 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+      width="1000" height="1210"
+      viewBox="0 0 1000 1210"
+      role="img" aria-labelledby="title desc">
+
+<title id="title">SM — Luminous GitHub Analytics</title>
+
+<desc id="desc">
+  Automatically generated GitHub activity statistics
+  for soumitmanna, with animated orbital analytics,
+  development streaks and repository languages.
+</desc>
+
+<style>
+
+.heading {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 700;
+  fill: #F0F0ED;
+}
+
+.meta {
+  font-family: Consolas, 'Courier New', monospace;
+  letter-spacing: 1.4px;
+  fill: #BDD0B9;
+}
+
+.body {
+  font-family: Arial, Helvetica, sans-serif;
+  fill: #B3BAB2;
+}
+
+.orbit {
+  transform-origin: 0px 0px;
+  animation: spin 24s linear infinite;
+}
+
+.reverse {
+  transform-origin: 0px 0px;
+  animation: spin 35s linear infinite reverse;
+}
+
+.pulse {
+  animation: breathe 5s ease-in-out infinite;
+}
+
+.travel {
+  animation: travel 7s linear infinite;
+}
+
+.sweep {
+  animation: sweep 9s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes breathe {
+  0%,100% { opacity: 1; }
+  50% { opacity: .45; }
+}
+
+@keyframes travel {
+  from { transform: translateX(0); }
+  to { transform: translateX(1070px); }
+}
+
+@keyframes sweep {
+  from { transform: translateX(0); }
+  to { transform: translateX(1070px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .orbit, .reverse, .pulse, .travel, .sweep {
+    animation: none !important;
+  }
+}
+
+</style>
+
+<defs>
+
+  <linearGradient id="surface"
+    x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop stop-color="#101113"/>
+    <stop offset=".55" stop-color="#131715"/>
+    <stop offset="1" stop-color="#202D23"/>
+  </linearGradient>
+
+  <linearGradient id="panel"
+    x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop stop-color="#151817"/>
+    <stop offset=".6" stop-color="#19231C"/>
+    <stop offset="1" stop-color="#293B2E"/>
+  </linearGradient>
+
+  <radialGradient id="glass"
+    cx="25%" cy="18%" r="95%">
+    <stop stop-color="#DCEBD6"/>
+    <stop offset=".22" stop-color="#829782"/>
+    <stop offset=".48" stop-color="#405744"/>
+    <stop offset=".75" stop-color="#19271E"/>
+    <stop offset=".91" stop-color="#405744"/>
+    <stop offset="1" stop-color="#BDD0B9"/>
+  </radialGradient>
+
+  <radialGradient id="halo">
+    <stop stop-color="#BDD0B9" stop-opacity=".28"/>
+    <stop offset=".5" stop-color="#BDD0B9"
+          stop-opacity=".08"/>
+    <stop offset="1" stop-color="#BDD0B9"
+          stop-opacity="0"/>
+  </radialGradient>
+
+  <linearGradient id="light">
+    <stop stop-color="#BDD0B9" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#E5F0DF"/>
+    <stop offset="1" stop-color="#BDD0B9"
+          stop-opacity="0"/>
+  </linearGradient>
+
+  <linearGradient id="shine">
+    <stop stop-color="#F0F0ED" stop-opacity="0"/>
+    <stop offset=".5" stop-color="#F0F0ED"
+          stop-opacity=".35"/>
+    <stop offset="1" stop-color="#F0F0ED"
+          stop-opacity="0"/>
+  </linearGradient>
+
+  <filter id="glow"
+    x="-150%" y="-150%"
+    width="400%" height="400%">
+    <feGaussianBlur stdDeviation="5"/>
+  </filter>
+
+  <filter id="soft"
+    x="-100%" y="-100%"
+    width="300%" height="300%">
+    <feGaussianBlur stdDeviation="13"/>
+  </filter>
+
+  <clipPath id="rhythmClip">
+    <rect x="65" y="741" width="870" height="8"/>
+  </clipPath>
+
+  <clipPath id="languageClip">
+    <rect x="65" y="906"
+          width="870" height="20" rx="10"/>
+  </clipPath>
+
+  <clipPath id="frame">
+    <rect x="18" y="18" width="964"
+          height="1174" rx="22"/>
+  </clipPath>
+
+</defs>
+
+<!-- Main workspace -->
+
+<rect width="1000" height="1210"
+      rx="26" fill="#101113"/>
+
+<rect x="18" y="18"
+      width="964" height="1174" rx="22"
+      fill="url(#surface)"
+      stroke="#738574" stroke-width="1.4"/>
+
+<g clip-path="url(#frame)">
+
+<ellipse cx="950" cy="1060"
+         rx="500" ry="460"
+         fill="url(#halo)"/>
+
+<!-- Header -->
+
+<text x="45" y="61" class="meta" font-size="15">
+  SM / GITHUB ANALYTICS
+</text>
+
+<g class="pulse">
+  <circle cx="735" cy="55" r="9"
+          fill="#BDD0B9" filter="url(#glow)"/>
+  <circle cx="735" cy="55" r="4" fill="#F0F0ED"/>
+</g>
+
+<text x="950" y="61" text-anchor="end"
+      class="meta" font-size="12">
+  AUTOMATED SNAPSHOT
+</text>
+
+<path d="M18 86 H982" stroke="#353638"/>
+
+<text x="45" y="145"
+      class="heading" font-size="43">
+  Progress, quantified.
+</text>
+
+<text x="45" y="182"
+      class="body" font-size="19">
+  A living record of exploration, development and consistency.
+</text>
+
+<!-- 01 / Activity Core -->
+
+<g transform="translate(275 365)">
+
+  <circle r="205" fill="url(#halo)"/>
+
+  <circle r="165" fill="none"
+          stroke="#BDD0B9" stroke-opacity=".13"/>
+
+  <g class="orbit" fill="none" stroke="#BDD0B9">
+
+    <circle r="150"
+            stroke-dasharray="2 8"
+            opacity=".4"/>
+
+    <circle r="150"
+            stroke-dasharray="95 847.5"
+            stroke-width="2.5"
+            stroke-linecap="round"/>
+
+    <circle cx="150" r="10"
+            fill="#BDD0B9"
+            filter="url(#glow)"/>
+
+    <circle cx="150" r="4"
+            fill="#F0F0ED"/>
+
+  </g>
+
+  <g class="reverse" fill="none" stroke="#BDD0B9">
+
+    <circle r="129" opacity=".25"/>
+
+    <circle r="129"
+            stroke-dasharray="55 755.5"
+            stroke-width="1.8"
+            stroke-linecap="round"/>
+
+  </g>
+
+  <circle r="108"
+          fill="#BDD0B9"
+          opacity=".22"
+          filter="url(#soft)"/>
+
+  <circle r="105"
+          fill="url(#glass)"
+          stroke="#BDD0B9" stroke-width="1.5"/>
+
+  <circle r="97"
+          fill="#142018"
+          opacity=".33"/>
+
+  <text y="8" text-anchor="middle"
+        class="heading" font-size="52">
+    91
+  </text>
+
+  <text y="35" text-anchor="middle"
+        class="meta" font-size="11">
+    CONTRIBUTIONS
+  </text>
+
+  <text y="54" text-anchor="middle"
+        class="meta" font-size="9">
+    PAST YEAR
+  </text>
+
+</g>
+
+<text x="275" y="558" text-anchor="middle"
+      class="meta" font-size="13">
+  01 / ACTIVITY CORE
+</text>
+
+
+        <g transform="translate(510 225)">
+
+          <rect width="207" height="130" rx="16"
+                fill="url(#panel)"
+                stroke="#526354"/>
+
+          <text x="17" y="28"
+                class="meta" font-size="12">
+            REPOSITORIES
+          </text>
+
+          <text x="17" y="78"
+                class="heading" font-size="37">
+            8
+          </text>
+
+          <text x="17" y="107"
+                class="body" font-size="13">
+            Public projects
+          </text>
+
+          <path d="M80 129 H187"
+                stroke="url(#light)"
+                class="pulse"/>
+
+        </g>
+        
+        <g transform="translate(732 225)">
+
+          <rect width="207" height="130" rx="16"
+                fill="url(#panel)"
+                stroke="#526354"/>
+
+          <text x="17" y="28"
+                class="meta" font-size="12">
+            STARS EARNED
+          </text>
+
+          <text x="17" y="78"
+                class="heading" font-size="37">
+            1
+          </text>
+
+          <text x="17" y="107"
+                class="body" font-size="13">
+            Public repositories
+          </text>
+
+          <path d="M80 129 H187"
+                stroke="url(#light)"
+                class="pulse"/>
+
+        </g>
+        
+        <g transform="translate(510 370)">
+
+          <rect width="207" height="130" rx="16"
+                fill="url(#panel)"
+                stroke="#526354"/>
+
+          <text x="17" y="28"
+                class="meta" font-size="12">
+            PULL REQUESTS
+          </text>
+
+          <text x="17" y="78"
+                class="heading" font-size="37">
+            0
+          </text>
+
+          <text x="17" y="107"
+                class="body" font-size="13">
+            Past-year contributions
+          </text>
+
+          <path d="M80 129 H187"
+                stroke="url(#light)"
+                class="pulse"/>
+
+        </g>
+        
+        <g transform="translate(732 370)">
+
+          <rect width="207" height="130" rx="16"
+                fill="url(#panel)"
+                stroke="#526354"/>
+
+          <text x="17" y="28"
+                class="meta" font-size="12">
+            FOLLOWERS
+          </text>
+
+          <text x="17" y="78"
+                class="heading" font-size="37">
+            0
+          </text>
+
+          <text x="17" y="107"
+                class="body" font-size="13">
+            Developer network
+          </text>
+
+          <path d="M80 129 H187"
+                stroke="url(#light)"
+                class="pulse"/>
+
+        </g>
+        
+
+<!-- 02 / Development Rhythm -->
+
+<rect x="36" y="595"
+      width="928" height="178" rx="17"
+      fill="url(#panel)"
+      stroke="#526354"/>
+
+<text x="65" y="625"
+      class="meta" font-size="12">
+  02 / DEVELOPMENT RHYTHM
+</text>
+
+<text x="65" y="660"
+      class="heading" font-size="27">
+  Consistency over time.
+</text>
+
+<text x="115" y="690"
+      class="body" font-size="16">
+  Current streak
+</text>
+
+<text x="115" y="725"
+      class="heading" font-size="29">
+  2 days
+</text>
+
+<path d="M500 681 V730"
+      stroke="#526354"/>
+
+<text x="565" y="690"
+      class="body" font-size="16">
+  Longest streak (past year)
+</text>
+
+<text x="565" y="725"
+      class="heading" font-size="29">
+  4 days
+</text>
+
+<path d="M65 745 H935"
+      stroke="#526354"
+      stroke-opacity=".65"/>
+
+<g clip-path="url(#rhythmClip)">
+
+  <g class="travel">
+    <rect x="-140" y="742"
+          width="140" height="6" rx="3"
+          fill="url(#light)"
+          filter="url(#glow)"/>
+
+    <rect x="-140" y="744"
+          width="140" height="2" rx="1"
+          fill="url(#light)"/>
+  </g>
+
+</g>
+
+<!-- 03 / Language Distribution -->
+
+<rect x="36" y="795"
+      width="928" height="290" rx="17"
+      fill="url(#panel)"
+      stroke="#526354"/>
+
+<text x="65" y="828"
+      class="meta" font-size="12">
+  03 / LANGUAGE DISTRIBUTION
+</text>
+
+<text x="65" y="865"
+      class="heading" font-size="28">
+  Languages in practice.
+</text>
+
+<text x="65" y="886"
+      class="body" font-size="13">
+  Public, non-fork project repositories by language bytes.
+</text>
+
+<rect x="65" y="906" width="870" height="20"
+      rx="10" fill="#293B2E"/>
+
+<g clip-path="url(#languageClip)">
+
+  
+        <rect x="65.000" y="906"
+              width="368.575" height="20"
+              fill="#BDD0B9"/>
+        
+        <rect x="433.575" y="906"
+              width="267.508" height="20"
+              fill="#819981"/>
+        
+        <rect x="701.083" y="906"
+              width="143.270" height="20"
+              fill="#526B58"/>
+        
+        <rect x="844.354" y="906"
+              width="43.505" height="20"
+              fill="#A3A3A3"/>
+        
+        <rect x="887.859" y="906"
+              width="47.141" height="20"
+              fill="#414B43"/>
+        
+
+  <rect class="sweep"
+        x="-130" y="906"
+        width="130" height="20"
+        fill="url(#shine)"/>
+
+</g>
+
+
+        <circle cx="70" cy="961"
+                r="5" fill="#BDD0B9"/>
+
+        <text x="88" y="966"
+              class="body" font-size="17">
+          Dart
+        </text>
+
+        <text x="467" y="966"
+              class="meta" font-size="15"
+              text-anchor="end">
+          42.4%
+        </text>
+        
+        <circle cx="515" cy="961"
+                r="5" fill="#819981"/>
+
+        <text x="533" y="966"
+              class="body" font-size="17">
+          Jupyter Notebook
+        </text>
+
+        <text x="912" y="966"
+              class="meta" font-size="15"
+              text-anchor="end">
+          30.7%
+        </text>
+        
+        <circle cx="70" cy="996"
+                r="5" fill="#526B58"/>
+
+        <text x="88" y="1001"
+              class="body" font-size="17">
+          HTML
+        </text>
+
+        <text x="467" y="1001"
+              class="meta" font-size="15"
+              text-anchor="end">
+          16.5%
+        </text>
+        
+        <circle cx="515" cy="996"
+                r="5" fill="#A3A3A3"/>
+
+        <text x="533" y="1001"
+              class="body" font-size="17">
+          Python
+        </text>
+
+        <text x="912" y="1001"
+              class="meta" font-size="15"
+              text-anchor="end">
+          5.0%
+        </text>
+        
+        <circle cx="70" cy="1031"
+                r="5" fill="#414B43"/>
+
+        <text x="88" y="1036"
+              class="body" font-size="17">
+          Other
+        </text>
+
+        <text x="467" y="1036"
+              class="meta" font-size="15"
+              text-anchor="end">
+          5.4%
+        </text>
+        
+
+<!-- Closing philosophy -->
+
+<text x="500" y="1126"
+      text-anchor="middle"
+      class="meta" font-size="14">
+  MEASURE PROGRESS. KEEP EVOLVING.
+</text>
+
+<path d="M18 1151 H982"
+      stroke="#353638"/>
+
+<text x="45" y="1177"
+      class="meta" font-size="11">
+  GITHUB DATA / UPDATED 27 DEC 2026
+</text>
+
+<text x="950" y="1177"
+      text-anchor="end"
+      class="meta" font-size="11">
+  SM / ANALYTICS
+</text>
+
+</g>
+</svg>
