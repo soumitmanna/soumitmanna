@@ -1,0 +1,953 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1000" height="1530"
+     viewBox="0 0 1000 1530"
+     role="img" aria-labelledby="title desc">
+
+  <title id="title">SM — Luminous Toolkit</title>
+  <desc id="desc">
+    A personal technical toolkit featuring twenty tools and skills
+    across five categories, with animated luminous glass icons.
+  </desc>
+
+  <style>
+    .heading {
+      font-family: Arial, Helvetica, sans-serif;
+      font-weight: 700;
+      fill: #F0F0ED;
+    }
+
+    .meta {
+      font-family: Consolas, 'Courier New', monospace;
+      fill: #BDD0B9;
+      letter-spacing: 2px;
+    }
+
+    .body {
+      font-family: Arial, Helvetica, sans-serif;
+      fill: #A3A3A3;
+    }
+
+    .tool-name {
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 17px;
+      fill: #DCE5DA;
+      text-anchor: middle;
+    }
+
+    .floating {
+      animation: float 7s ease-in-out infinite;
+    }
+
+    .delay-one { animation-delay: -1.2s; }
+    .delay-two { animation-delay: -2.4s; }
+    .delay-three { animation-delay: -3.6s; }
+    .delay-four { animation-delay: -4.8s; }
+    .delay-five { animation-delay: -6s; }
+
+    .pulse {
+      animation: breathe 5s ease-in-out infinite;
+    }
+
+    .ambient {
+      animation: ambientLight 12s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-5px); }
+    }
+
+    @keyframes breathe {
+      0%, 100% { opacity: 1; }
+      50% { opacity: .4; }
+    }
+
+    @keyframes ambientLight {
+      0%, 100% { opacity: .65; }
+      50% { opacity: 1; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .floating, .pulse, .ambient {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <defs>
+
+    <!-- Signature carbon surface -->
+
+    <linearGradient id="surface"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101113"/>
+      <stop offset="60%" stop-color="#131715"/>
+      <stop offset="100%" stop-color="#202D23"/>
+    </linearGradient>
+
+    <linearGradient id="panel"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#151817"/>
+      <stop offset="100%" stop-color="#19231C"/>
+    </linearGradient>
+
+    <!-- Luminous glass material -->
+
+    <radialGradient id="glass"
+                    cx="22%" cy="10%" r="95%">
+      <stop offset="0%" stop-color="#C6D9BE"/>
+      <stop offset="22%" stop-color="#829782"/>
+      <stop offset="45%" stop-color="#405744"/>
+      <stop offset="72%" stop-color="#19271E"/>
+      <stop offset="90%" stop-color="#354D3B"/>
+      <stop offset="100%" stop-color="#9DB39A"/>
+    </radialGradient>
+
+    <radialGradient id="halo">
+      <stop offset="0%" stop-color="#BDD0B9"
+            stop-opacity=".28"/>
+      <stop offset="50%" stop-color="#BDD0B9"
+            stop-opacity=".08"/>
+      <stop offset="100%" stop-color="#BDD0B9"
+            stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="border"
+                    x1="0%" y1="0%"
+                    x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#738574"/>
+      <stop offset="35%" stop-color="#353638"/>
+      <stop offset="70%" stop-color="#465749"/>
+      <stop offset="100%" stop-color="#A3B4A4"/>
+    </linearGradient>
+
+    <linearGradient id="light">
+      <stop offset="0%" stop-color="#BDD0B9"
+            stop-opacity="0"/>
+      <stop offset="50%" stop-color="#E5F0DF"
+            stop-opacity=".8"/>
+      <stop offset="100%" stop-color="#BDD0B9"
+            stop-opacity="0"/>
+    </linearGradient>
+
+    <filter id="glow"
+            x="-150%" y="-150%"
+            width="400%" height="400%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+
+    <filter id="soft"
+            x="-100%" y="-100%"
+            width="300%" height="300%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+
+    <clipPath id="frame">
+      <rect x="18" y="18" width="964"
+            height="1494" rx="22"/>
+    </clipPath>
+
+    <!-- Reusable glass instrument tile -->
+
+    <g id="tile">
+
+      <rect x="-43" y="-41"
+            width="86" height="86" rx="18"
+            fill="#000000" opacity=".35"
+            filter="url(#soft)"/>
+
+      <rect x="-42" y="-42"
+            width="84" height="84" rx="17"
+            fill="url(#glass)"
+            stroke="#BDD0B9"
+            stroke-opacity=".75"
+            stroke-width="1.3"/>
+
+      <rect x="-37" y="-37"
+            width="74" height="74" rx="13"
+            fill="#162119"
+            fill-opacity=".36"
+            stroke="#BDD0B9"
+            stroke-opacity=".18"/>
+
+      <path d="M-34 8 V-25
+               Q-34 -34 -25 -34 H10"
+            fill="none"
+            stroke="#E5F0DF"
+            stroke-width="1.4"
+            stroke-opacity=".65"/>
+
+      <path d="M36 8 V26
+               Q36 36 26 36 H-8"
+            fill="none"
+            stroke="#BDD0B9"
+            stroke-width="5"
+            opacity=".65"
+            filter="url(#glow)"/>
+
+      <path d="M-29 -41 H29"
+            stroke="url(#light)"
+            stroke-width="1.4"/>
+
+    </g>
+
+    <!-- Python -->
+
+    <g id="python">
+      <path d="M-4 -24 H12
+               Q22 -24 22 -14 V-4
+               Q22 5 12 5 H-6
+               V12 H-20 Q-28 12 -28 2
+               V-6 Q-28 -16 -18 -16 H-4
+               V-10 H12 V-14 H-4Z"
+            fill="#BDD0B9"/>
+
+      <path d="M4 24 H-12
+               Q-22 24 -22 14 V4
+               Q-22 -5 -12 -5 H6
+               V-12 H20 Q28 -12 28 -2
+               V6 Q28 16 18 16 H4
+               V10 H-12 V14 H4Z"
+            fill="#E5F0DF"
+            transform="translate(0 5)"/>
+
+      <circle cx="13" cy="-18" r="2.6"
+              fill="#263B2B"/>
+      <circle cx="-13" cy="23" r="2.6"
+              fill="#263B2B"/>
+    </g>
+
+    <!-- Dart -->
+
+    <g id="dart" fill="#BDD0B9"
+       fill-opacity=".35"
+       stroke="#DCEBD6" stroke-width="2.5">
+
+      <path d="M-25 -8 L-6 -25
+               L19 -20 L28 8
+               L8 28 L-20 19Z"/>
+
+      <path d="M-6 -25 L-3 3
+               L28 8 M-25 -8 L-3 3
+               L8 28" fill="none"/>
+    </g>
+
+    <!-- HTML -->
+
+    <g id="html">
+      <path d="M-23 -26 H23
+               L19 19 L0 28 L-19 19Z"
+            fill="none"
+            stroke="#DCEBD6" stroke-width="2.5"/>
+
+      <text x="0" y="14"
+            text-anchor="middle"
+            font-family="Arial, sans-serif"
+            font-size="37" font-weight="700"
+            fill="#DCEBD6">5</text>
+    </g>
+
+    <!-- CSS -->
+
+    <g id="css">
+      <path d="M-23 -26 H23
+               L19 19 L0 28 L-19 19Z"
+            fill="none"
+            stroke="#DCEBD6" stroke-width="2.5"/>
+
+      <text x="0" y="14"
+            text-anchor="middle"
+            font-family="Arial, sans-serif"
+            font-size="37" font-weight="700"
+            fill="#DCEBD6">3</text>
+    </g>
+
+    <!-- TensorFlow -->
+
+    <g id="tensorflow" fill="#DCEBD6">
+      <path d="M-26 -12 L0 -27 L26 -12
+               V0 L6 -12 V27 L-6 20
+               V-12 L-26 0Z"/>
+      <path d="M6 0 L20 8 V20 L6 12Z"
+            fill="#BDD0B9"/>
+    </g>
+
+    <!-- PyTorch -->
+
+    <g id="pytorch">
+      <path d="M0 -26 L-18 -8
+               A24 24 0 1 0 18 -8"
+            fill="none"
+            stroke="#DCEBD6"
+            stroke-width="6"
+            stroke-linecap="round"/>
+
+      <circle cx="18" cy="-21"
+              r="5" fill="#DCEBD6"/>
+    </g>
+
+    <!-- Scikit-learn -->
+
+    <g id="sklearn">
+      <ellipse cx="-7" cy="-6"
+               rx="22" ry="15"
+               fill="#BDD0B9" opacity=".3"/>
+
+      <ellipse cx="7" cy="7"
+               rx="22" ry="18"
+               fill="none"
+               stroke="#DCEBD6"
+               stroke-width="1.5"/>
+
+      <path d="M-19 11 L-7 -11
+               L7 8 L21 -15"
+            fill="none"
+            stroke="#E5F0DF"
+            stroke-width="3"/>
+
+      <g fill="#E5F0DF">
+        <circle cx="-19" cy="11" r="3"/>
+        <circle cx="-7" cy="-11" r="3"/>
+        <circle cx="7" cy="8" r="3"/>
+        <circle cx="21" cy="-15" r="3"/>
+      </g>
+    </g>
+
+    <!-- RoBERTa / symbolic neural network -->
+
+    <g id="roberta">
+      <g fill="none" stroke="#BDD0B9"
+         stroke-width="1.8">
+
+        <path d="M-21 -20 L0 0 L21 -20
+                 M-21 20 L0 0 L21 20
+                 M-21 -20 V20
+                 M21 -20 V20"/>
+
+      </g>
+
+      <g fill="#DCEBD6">
+        <circle cx="-21" cy="-20" r="6"/>
+        <circle cx="21" cy="-20" r="6"/>
+        <circle cx="-21" cy="20" r="6"/>
+        <circle cx="21" cy="20" r="6"/>
+        <circle r="8"/>
+      </g>
+    </g>
+
+    <!-- CUDA / GPU computing -->
+
+    <g id="cuda">
+      <path d="M-28 0 Q0 -31 28 0
+               Q0 31 -28 0Z"
+            fill="none"
+            stroke="#DCEBD6" stroke-width="2.5"/>
+
+      <path d="M-16 0 Q0 -16 16 0
+               Q0 16 -16 0Z"
+            fill="none"
+            stroke="#BDD0B9" stroke-width="2.5"/>
+
+      <circle r="6" fill="#DCEBD6"/>
+    </g>
+
+    <!-- Flutter -->
+
+    <g id="flutter" fill="#DCEBD6">
+      <path d="M-27 0 L2 -29 H21
+               L-17 10Z"/>
+      <path d="M-9 10 L9 -8 H28
+               L10 10 L28 29 H9Z"/>
+    </g>
+
+    <!-- React -->
+
+    <g id="react">
+      <g stroke="#DCEBD6"
+         stroke-width="2.2" fill="none">
+
+        <ellipse rx="29" ry="11"/>
+        <ellipse rx="29" ry="11"
+                 transform="rotate(60)"/>
+        <ellipse rx="29" ry="11"
+                 transform="rotate(-60)"/>
+
+      </g>
+      <circle r="5.5" fill="#DCEBD6"/>
+    </g>
+
+    <!-- Firebase -->
+
+    <g id="firebase">
+      <path d="M-24 19 L-15 -29
+               L-2 -8 L8 -21 L26 23
+               L0 33Z"
+            fill="#BDD0B9"/>
+
+      <path d="M-24 19 L8 -21
+               L26 23 L0 33Z"
+            fill="#E5F0DF" opacity=".65"/>
+    </g>
+
+    <!-- Tailwind CSS -->
+
+    <g id="tailwind" fill="#DCEBD6">
+      <path d="M-29 -5
+               Q-18 -25 -2 -15
+               Q13 -5 29 -17
+               Q18 6 3 -3
+               Q-14 -15 -29 -5Z"/>
+
+      <path d="M-29 13
+               Q-18 -7 -2 3
+               Q13 13 29 1
+               Q18 24 3 15
+               Q-14 3 -29 13Z"/>
+    </g>
+
+    <!-- Flask / symbolic flask -->
+
+    <g id="flask">
+      <path d="M-10 -27 H10
+               M-6 -27 V-8
+               L-25 23 Q-28 29 -19 29
+               H19 Q28 29 25 23
+               L6 -8 V-27
+               M-18 15 H18"
+            fill="none"
+            stroke="#DCEBD6"
+            stroke-width="3"
+            stroke-linejoin="round"
+            stroke-linecap="round"/>
+
+      <circle cx="-5" cy="22"
+              r="3" fill="#BDD0B9"/>
+      <circle cx="7" cy="18"
+              r="2" fill="#BDD0B9"/>
+    </g>
+
+    <!-- Google Maps / location -->
+
+    <g id="maps">
+      <path d="M0 -29
+               A20 20 0 0 0 -20 -9
+               Q-20 8 0 30
+               Q20 8 20 -9
+               A20 20 0 0 0 0 -29Z"
+            fill="none"
+            stroke="#DCEBD6"
+            stroke-width="3"/>
+
+      <circle cy="-10" r="8"
+              fill="#BDD0B9"/>
+    </g>
+
+    <!-- Security shield -->
+
+    <g id="security">
+      <path d="M0 -29 L25 -19 V1
+               Q25 19 0 31
+               Q-25 19 -25 1 V-19Z"
+            fill="#BDD0B9"
+            fill-opacity=".16"
+            stroke="#DCEBD6"
+            stroke-width="2.5"/>
+
+      <path d="M-13 0 L-4 10 L15 -10"
+            fill="none"
+            stroke="#E5F0DF"
+            stroke-width="3.5"
+            stroke-linecap="round"
+            stroke-linejoin="round"/>
+    </g>
+
+    <!-- Networking -->
+
+    <g id="network">
+
+      <path d="M0 -23 L-24 20 H24Z
+               M0 -23 V7
+               M-24 20 L0 7 L24 20"
+            fill="none"
+            stroke="#BDD0B9"
+            stroke-width="2.5"/>
+
+      <g fill="#DCEBD6">
+        <circle cy="-23" r="7"/>
+        <circle cx="-24" cy="20" r="7"/>
+        <circle cx="24" cy="20" r="7"/>
+        <circle cy="7" r="5"/>
+      </g>
+    </g>
+
+    <!-- Security testing -->
+
+    <g id="testing">
+      <circle r="26"
+              fill="none"
+              stroke="#DCEBD6"
+              stroke-width="2.5"/>
+
+      <circle r="17"
+              fill="none"
+              stroke="#BDD0B9"
+              stroke-opacity=".65"
+              stroke-width="1.6"/>
+
+      <path d="M0 -32 V-18
+               M0 18 V32
+               M-32 0 H-18
+               M18 0 H32"
+            stroke="#DCEBD6"
+            stroke-width="2.5"/>
+
+      <circle r="5"
+              fill="#DCEBD6"/>
+    </g>
+
+    <!-- Git -->
+
+    <g id="git">
+      <rect x="-21" y="-21"
+            width="42" height="42" rx="5"
+            transform="rotate(45)"
+            fill="none"
+            stroke="#DCEBD6"
+            stroke-width="2.5"/>
+
+      <path d="M-14 -14 L13 13
+               M-3 -3 V20"
+            stroke="#DCEBD6"
+            stroke-width="3"/>
+
+      <g fill="#DCEBD6">
+        <circle cx="-14" cy="-14" r="5"/>
+        <circle cx="13" cy="13" r="5"/>
+        <circle cx="-3" cy="20" r="5"/>
+      </g>
+    </g>
+
+    <!-- GitHub -->
+
+    <g id="github" fill="#DCEBD6">
+      <path transform="translate(-30 -30) scale(2.5)"
+            d="M12 0C5.37 0 0 5.37 0 12
+               c0 5.3 3.44 9.8 8.21 11.39
+               .6.11.82-.26.82-.58
+               0-.29-.01-1.04-.01-2.04
+               -3.34.73-4.04-1.61-4.04-1.61
+               -.55-1.39-1.33-1.76-1.33-1.76
+               -1.09-.74.08-.73.08-.73
+               1.2.08 1.84 1.23 1.84 1.23
+               1.07 1.83 2.81 1.3 3.49.99
+               .11-.78.42-1.3.76-1.6
+               -2.67-.3-5.47-1.34-5.47-5.93
+               0-1.31.47-2.38 1.23-3.22
+               -.12-.3-.53-1.52.12-3.18
+               0 0 1.01-.32 3.3 1.23
+               .96-.27 1.98-.4 3-.4
+               1.02 0 2.04.13 3 .4
+               2.29-1.55 3.3-1.23 3.3-1.23
+               .65 1.66.24 2.88.12 3.18
+               .76.84 1.23 1.91 1.23 3.22
+               0 4.6-2.81 5.62-5.49 5.92
+               .43.37.81 1.1.81 2.22
+               0 1.61-.01 2.91-.01 3.31
+               0 .32.22.69.83.57
+               C20.57 21.8 24 17.3 24 12
+               24 5.37 18.63 0 12 0Z"/>
+    </g>
+
+  </defs>
+
+  <!-- Main workspace -->
+
+  <rect width="1000" height="1530"
+        rx="26" fill="#101113"/>
+
+  <rect x="18" y="18"
+        width="964" height="1494"
+        rx="22"
+        fill="url(#surface)"
+        stroke="url(#border)"
+        stroke-width="1.5"/>
+
+  <g clip-path="url(#frame)">
+
+    <!-- Ambient illumination -->
+
+    <ellipse class="ambient"
+             cx="960" cy="1400"
+             rx="550" ry="550"
+             fill="url(#halo)"/>
+
+    <!-- Workspace header -->
+
+    <text x="45" y="61"
+          class="meta" font-size="15">
+      SM / TECHNICAL TOOLKIT
+    </text>
+
+    <g class="pulse">
+      <circle cx="710" cy="55" r="9"
+              fill="#BDD0B9"
+              filter="url(#glow)"/>
+      <circle cx="710" cy="55" r="4"
+              fill="#BDD0B9"/>
+    </g>
+
+    <text x="950" y="61"
+          class="meta" font-size="12"
+          text-anchor="end">
+      CONTINUOUS LEARNING
+    </text>
+
+    <path d="M18 86 H982"
+          stroke="#353638"/>
+
+    <!-- Introduction -->
+
+    <text x="45" y="145"
+          class="heading" font-size="43">
+      Tools of my craft.
+    </text>
+
+    <text x="45" y="182"
+          class="body" font-size="19">
+      Different technologies. One intention — to build meaningful things.
+    </text>
+
+    <!-- ================================== -->
+    <!-- 01 / LANGUAGES & FOUNDATIONS      -->
+    <!-- ================================== -->
+
+    <g transform="translate(0 215)">
+
+      <rect x="36" y="0"
+            width="928" height="228"
+            rx="15" fill="url(#panel)"
+            stroke="#435247"/>
+
+      <text x="57" y="37"
+            class="meta" font-size="15">01 /</text>
+
+      <text x="115" y="37"
+            class="heading" font-size="25">
+        Languages &amp; Foundations
+      </text>
+
+      <text x="57" y="65"
+            class="body" font-size="16">
+        The building blocks.
+      </text>
+
+      <g transform="translate(180 135)">
+        <g class="floating">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#python"/>
+        </g>
+        <text class="tool-name" y="69">Python</text>
+      </g>
+
+      <g transform="translate(390 135)">
+        <g class="floating delay-one">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#dart"/>
+        </g>
+        <text class="tool-name" y="69">Dart</text>
+      </g>
+
+      <g transform="translate(610 135)">
+        <g class="floating delay-two">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#html"/>
+        </g>
+        <text class="tool-name" y="69">HTML</text>
+      </g>
+
+      <g transform="translate(820 135)">
+        <g class="floating delay-three">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#css"/>
+        </g>
+        <text class="tool-name" y="69">CSS</text>
+      </g>
+
+      <path d="M320 221 H680"
+            stroke="url(#light)" opacity=".35"/>
+
+    </g>
+
+    <!-- ================================== -->
+    <!-- 02 / AI & MACHINE LEARNING         -->
+    <!-- ================================== -->
+
+    <g transform="translate(0 458)">
+
+      <rect x="36" y="0"
+            width="928" height="228"
+            rx="15" fill="url(#panel)"
+            stroke="#435247"/>
+
+      <text x="57" y="37"
+            class="meta" font-size="15">02 /</text>
+
+      <text x="115" y="37"
+            class="heading" font-size="25">
+        AI &amp; Machine Learning
+      </text>
+
+      <text x="57" y="65"
+            class="body" font-size="16">
+        Exploring intelligent systems.
+      </text>
+
+      <g transform="translate(145 135)">
+        <g class="floating">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#tensorflow"/>
+        </g>
+        <text class="tool-name" y="69">TensorFlow</text>
+      </g>
+
+      <g transform="translate(322 135)">
+        <g class="floating delay-one">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#pytorch"/>
+        </g>
+        <text class="tool-name" y="69">PyTorch</text>
+      </g>
+
+      <g transform="translate(500 135)">
+        <g class="floating delay-two">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#sklearn"/>
+        </g>
+        <text class="tool-name" y="69">Scikit-learn</text>
+      </g>
+
+      <g transform="translate(678 135)">
+        <g class="floating delay-three">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#roberta"/>
+        </g>
+        <text class="tool-name" y="69">RoBERTa</text>
+      </g>
+
+      <g transform="translate(855 135)">
+        <g class="floating delay-four">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#cuda"/>
+        </g>
+        <text class="tool-name" y="69">CUDA</text>
+      </g>
+
+      <path d="M320 221 H680"
+            stroke="url(#light)" opacity=".35"/>
+
+    </g>
+
+    <!-- ================================== -->
+    <!-- 03 / SOFTWARE & APP DEVELOPMENT   -->
+    <!-- ================================== -->
+
+    <g transform="translate(0 701)">
+
+      <rect x="36" y="0"
+            width="928" height="228"
+            rx="15" fill="url(#panel)"
+            stroke="#435247"/>
+
+      <text x="57" y="37"
+            class="meta" font-size="15">03 /</text>
+
+      <text x="115" y="37"
+            class="heading" font-size="25">
+        Software &amp; App Development
+      </text>
+
+      <text x="57" y="65"
+            class="body" font-size="16">
+        Turning ideas into experiences.
+      </text>
+
+      <g transform="translate(115 135)">
+        <g class="floating">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#flutter"/>
+        </g>
+        <text class="tool-name" y="69">Flutter</text>
+      </g>
+
+      <g transform="translate(269 135)">
+        <g class="floating delay-one">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#react"/>
+        </g>
+        <text class="tool-name" y="69">React</text>
+      </g>
+
+      <g transform="translate(423 135)">
+        <g class="floating delay-two">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#firebase"/>
+        </g>
+        <text class="tool-name" y="69">Firebase</text>
+      </g>
+
+      <g transform="translate(577 135)">
+        <g class="floating delay-three">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#tailwind"/>
+        </g>
+        <text class="tool-name" y="69">Tailwind CSS</text>
+      </g>
+
+      <g transform="translate(731 135)">
+        <g class="floating delay-four">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#flask"/>
+        </g>
+        <text class="tool-name" y="69">Flask</text>
+      </g>
+
+      <g transform="translate(885 135)">
+        <g class="floating delay-five">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#maps"/>
+        </g>
+        <text class="tool-name" y="69">Google Maps</text>
+      </g>
+
+      <path d="M320 221 H680"
+            stroke="url(#light)" opacity=".35"/>
+
+    </g>
+
+    <!-- ================================== -->
+    <!-- 04 / CYBERSECURITY                 -->
+    <!-- ================================== -->
+
+    <g transform="translate(0 944)">
+
+      <rect x="36" y="0"
+            width="928" height="228"
+            rx="15" fill="url(#panel)"
+            stroke="#435247"/>
+
+      <text x="57" y="37"
+            class="meta" font-size="15">04 /</text>
+
+      <text x="115" y="37"
+            class="heading" font-size="25">
+        Cybersecurity
+      </text>
+
+      <text x="57" y="65"
+            class="body" font-size="16">
+        Understanding and defending digital systems.
+      </text>
+
+      <g transform="translate(230 135)">
+        <g class="floating">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#security"/>
+        </g>
+        <text class="tool-name" y="69">TryHackMe</text>
+      </g>
+
+      <g transform="translate(500 135)">
+        <g class="floating delay-two">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#network"/>
+        </g>
+        <text class="tool-name" y="69">Networking</text>
+      </g>
+
+      <g transform="translate(770 135)">
+        <g class="floating delay-four">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#testing"/>
+        </g>
+        <text class="tool-name" y="69">Security Testing</text>
+      </g>
+
+      <path d="M320 221 H680"
+            stroke="url(#light)" opacity=".35"/>
+
+    </g>
+
+    <!-- ================================== -->
+    <!-- 05 / DEVELOPMENT & VERSION CONTROL -->
+    <!-- ================================== -->
+
+    <g transform="translate(0 1187)">
+
+      <rect x="36" y="0"
+            width="928" height="228"
+            rx="15" fill="url(#panel)"
+            stroke="#435247"/>
+
+      <text x="57" y="37"
+            class="meta" font-size="15">05 /</text>
+
+      <text x="115" y="37"
+            class="heading" font-size="25">
+        Development &amp; Version Control
+      </text>
+
+      <text x="57" y="65"
+            class="body" font-size="16">
+        Building with structure and intention.
+      </text>
+
+      <g transform="translate(350 135)">
+        <g class="floating">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#git"/>
+        </g>
+        <text class="tool-name" y="69">Git</text>
+      </g>
+
+      <g transform="translate(650 135)">
+        <g class="floating delay-three">
+          <use xlink:href="#tile"/>
+          <use xlink:href="#github"/>
+        </g>
+        <text class="tool-name" y="69">GitHub</text>
+      </g>
+
+      <path d="M320 221 H680"
+            stroke="url(#light)" opacity=".35"/>
+
+    </g>
+
+    <!-- Signature footer -->
+
+    <text x="500" y="1450"
+          class="meta"
+          text-anchor="middle"
+          font-size="14">
+      KNOWLEDGE IS NEVER STATIC.
+    </text>
+
+    <path d="M18 1471 H982"
+          stroke="#353638"/>
+
+    <text x="45" y="1495"
+          class="meta" font-size="11">
+      20 TOOLS &amp; SKILLS / 05 CATEGORIES
+    </text>
+
+    <text x="950" y="1495"
+          class="meta" font-size="11"
+          text-anchor="end">
+      SM / TOOLKIT
+    </text>
+
+  </g>
+
+</svg>
