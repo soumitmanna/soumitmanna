@@ -77,3 +77,13 @@ Ideas translated into research, systems and experiences.
 </p>
 
 ---
+
+`05 / TECHNICAL TOOLKIT`
+
+## Tools of my craft.
+
+<p align="center">
+  <img src="./assets/luminous-toolkit.svg" width="100%" alt="Soumit Manna — Luminous Technical Toolkit"/>
+</p>
+
+---
