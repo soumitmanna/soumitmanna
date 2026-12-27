@@ -87,3 +87,13 @@ Ideas translated into research, systems and experiences.
 </p>
 
 ---
+
+`06 / PROFESSIONAL EXPERIENCE`
+
+## Experience with intention.
+
+<p align="center">
+  <img src="./assets/professional-journey.svg" width="100%" alt="Soumit Manna — Professional Journey"/>
+</p>
+
+---
