@@ -45,3 +45,35 @@ Currently open to internship opportunities in Cybersecurity and Software Develop
 </p>
 
 ---
+
+`04 / SELECTED WORK`
+
+## Things I'm building.
+
+Ideas translated into research, systems and experiences.
+
+<p align="center">
+  <img src="./assets/project-teda-mh.svg" width="100%" alt="TEDA-MH — Emotion-aware AI research"/>
+</p>
+
+<p align="center">
+  <img src="./assets/project-safestreet.svg" width="100%" alt="SafeStreet — Personal safety and emergency response"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/soumitmanna/ransomware-behavior-detection">
+    <img src="./assets/project-ransomware.svg" width="100%" alt="Ransomware Detection — Defensive cybersecurity"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/soumitmanna/CHRYSALIS_Component_Quest">
+    <img src="./assets/project-chrysalis.svg" width="100%" alt="Project Chrysalis — Applied AI and IoT research"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="./assets/project-portfolio.svg" width="100%" alt="SM — Personal Portfolio"/>
+</p>
+
+---
