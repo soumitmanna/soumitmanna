@@ -117,3 +117,36 @@ Ideas translated into research, systems and experiences.
 </p>
 
 ---
+
+`09 / PERSONAL SIGNATURE`
+
+<p align="center">
+  <img src="./assets/signature-footer.svg" width="100%" alt="SM — Build with intention"/>
+</p>
+
+<p align="center">
+  <code>SM / CONNECT</code>
+</p>
+
+<h2 align="center">Beyond the workspace.</h2>
+
+<p align="center">
+  <a href="mailto:soumitmanna.india@gmail.com">
+    <img src="./assets/social-email.svg" width="20%" alt="Email"/>
+  </a>
+  <a href="https://www.linkedin.com/in/soumit-manna/">
+    <img src="./assets/social-linkedin.svg" width="20%" alt="LinkedIn"/>
+  </a>
+  <a href="https://www.youtube.com/@iamsoumitmanna">
+    <img src="./assets/social-youtube.svg" width="20%" alt="YouTube"/>
+  </a>
+  <a href="https://www.instagram.com/the.lens.yogi/">
+    <img src="./assets/social-instagram.svg" width="20%" alt="Instagram"/>
+  </a>
+</p>
+
+<p align="center">
+  <code>CONNECT. COLLABORATE. CREATE.</code>
+</p>
+
+---
