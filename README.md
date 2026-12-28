@@ -107,3 +107,13 @@ Ideas translated into research, systems and experiences.
 </p>
 
 ---
+
+`08 / CONTRIBUTION SIGNAL`
+
+## Every contribution leaves a signal.
+
+<p align="center">
+  <img src="./assets/contribution-signal.svg" width="100%" alt="Soumit Manna — Luminous Contribution Signal"/>
+</p>
+
+---
