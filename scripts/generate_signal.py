@@ -152,6 +152,7 @@ def build_wave(data):
 
     month_labels = []
     last_month = None
+    last_label_x = -100
 
     for index in range(week_count):
 
@@ -165,14 +166,18 @@ def build_wave(data):
                 index / max(week_count - 1, 1)
             ) * (right - left)
 
-            month_labels.append(f"""
-            <text x="{x:.2f}" y="482"
-                  class="body" font-size="11">
-              {current.strftime("%b").upper()}
-            </text>
-            """)
+            if x - last_label_x >= 35:
 
-            last_month = month
+                month_labels.append(f"""
+                <text x="{x:.2f}" y="482"
+                      class="body" font-size="11">
+                  {current.strftime("%b").upper()}
+                </text>
+                """)
+
+                last_label_x = x
+                last_month = month
+
 
     grid = []
 
@@ -239,6 +244,7 @@ def build_matrix(data):
     cell_size = pitch - 2.5
 
     last_month = None
+    last_label_x = -100
 
     for week in range(week_count):
 
@@ -250,14 +256,17 @@ def build_matrix(data):
 
         if month != last_month:
 
-            labels.append(f"""
-            <text x="{x:.2f}" y="646"
-                  class="body" font-size="11">
-              {week_date.strftime("%b").upper()}
-            </text>
-            """)
+            if x - last_label_x >= 35:
 
-            last_month = month
+                labels.append(f"""
+                <text x="{x:.2f}" y="646"
+                      class="body" font-size="11">
+                  {week_date.strftime("%b").upper()}
+                </text>
+                """)
+
+                last_label_x = x
+                last_month = month
 
         # Stagger the animation from left to right.
 
