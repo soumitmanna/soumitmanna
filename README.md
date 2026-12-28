@@ -97,3 +97,13 @@ Ideas translated into research, systems and experiences.
 </p>
 
 ---
+
+`07 / GITHUB ANALYTICS`
+
+## Progress, quantified.
+
+<p align="center">
+  <img src="./assets/github-analytics.svg" width="100%" alt="Soumit Manna — Luminous GitHub Analytics Console"/>
+</p>
+
+---
