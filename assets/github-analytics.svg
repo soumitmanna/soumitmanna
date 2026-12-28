@@ -256,7 +256,7 @@
 
   <text y="8" text-anchor="middle"
         class="heading" font-size="52">
-    91
+    95
   </text>
 
   <text y="35" text-anchor="middle"
@@ -410,7 +410,7 @@
 
 <text x="115" y="725"
       class="heading" font-size="29">
-  2 days
+  3 days
 </text>
 
 <path d="M500 681 V730"
