@@ -5,7 +5,7 @@ from datetime import datetime, timezone, date, timedelta
 from collections import defaultdict
 from pathlib import Path
 from html import escape
-
+from generate_signal import save_signal
 # ==========================================
 # SM / LUMINOUS ANALYTICS CONSOLE
 # Carbon x Pastel Sage
@@ -810,6 +810,8 @@ def main():
     temporary = OUTPUT.with_suffix(".tmp")
     temporary.write_text(svg, encoding="utf-8")
     temporary.replace(OUTPUT)
+
+    save_signal(stats["days"])
 
     print("SM / Luminous Analytics Console generated.")
     print(f"Saved to: {OUTPUT}")
