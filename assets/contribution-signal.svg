@@ -133,7 +133,7 @@
   </clipPath>
 
   <path id="signalPath"
-        d="M 85.00 450.00 L 101.35 450.00 L 117.69 450.00 L 134.04 450.00 L 150.38 450.00 L 166.73 450.00 L 183.08 450.00 L 199.42 450.00 L 215.77 450.00 L 232.12 419.06 L 248.46 450.00 L 264.81 450.00 L 281.15 450.00 L 297.50 450.00 L 313.85 450.00 L 330.19 450.00 L 346.54 450.00 L 362.88 450.00 L 379.23 450.00 L 395.58 450.00 L 411.92 450.00 L 428.27 450.00 L 444.62 367.50 L 460.96 367.50 L 477.31 398.44 L 493.65 408.75 L 510.00 336.56 L 526.35 398.44 L 542.69 388.12 L 559.04 336.56 L 575.38 450.00 L 591.73 450.00 L 608.08 450.00 L 624.42 450.00 L 640.77 450.00 L 657.12 450.00 L 673.46 450.00 L 689.81 450.00 L 706.15 388.12 L 722.50 450.00 L 738.85 450.00 L 755.19 450.00 L 771.54 450.00 L 787.88 450.00 L 804.23 450.00 L 820.58 450.00 L 836.92 450.00 L 853.27 450.00 L 869.62 450.00 L 885.96 450.00 L 902.31 450.00 L 918.65 285.00 L 935.00 326.25"/>
+        d="M 85.00 450.00 L 101.35 450.00 L 117.69 450.00 L 134.04 450.00 L 150.38 450.00 L 166.73 450.00 L 183.08 450.00 L 199.42 450.00 L 215.77 450.00 L 232.12 419.06 L 248.46 450.00 L 264.81 450.00 L 281.15 450.00 L 297.50 450.00 L 313.85 450.00 L 330.19 450.00 L 346.54 450.00 L 362.88 450.00 L 379.23 450.00 L 395.58 450.00 L 411.92 450.00 L 428.27 450.00 L 444.62 367.50 L 460.96 367.50 L 477.31 398.44 L 493.65 408.75 L 510.00 336.56 L 526.35 398.44 L 542.69 388.12 L 559.04 336.56 L 575.38 450.00 L 591.73 450.00 L 608.08 450.00 L 624.42 450.00 L 640.77 450.00 L 657.12 450.00 L 673.46 450.00 L 689.81 450.00 L 706.15 388.12 L 722.50 450.00 L 738.85 450.00 L 755.19 450.00 L 771.54 450.00 L 787.88 450.00 L 804.23 450.00 L 820.58 450.00 L 836.92 450.00 L 853.27 450.00 L 869.62 450.00 L 885.96 450.00 L 902.31 450.00 L 918.65 285.00 L 935.00 285.00"/>
 
 </defs>
 
@@ -264,7 +264,7 @@
         </text>
         
 
-<path d="M 85.00 450.00 L 101.35 450.00 L 117.69 450.00 L 134.04 450.00 L 150.38 450.00 L 166.73 450.00 L 183.08 450.00 L 199.42 450.00 L 215.77 450.00 L 232.12 419.06 L 248.46 450.00 L 264.81 450.00 L 281.15 450.00 L 297.50 450.00 L 313.85 450.00 L 330.19 450.00 L 346.54 450.00 L 362.88 450.00 L 379.23 450.00 L 395.58 450.00 L 411.92 450.00 L 428.27 450.00 L 444.62 367.50 L 460.96 367.50 L 477.31 398.44 L 493.65 408.75 L 510.00 336.56 L 526.35 398.44 L 542.69 388.12 L 559.04 336.56 L 575.38 450.00 L 591.73 450.00 L 608.08 450.00 L 624.42 450.00 L 640.77 450.00 L 657.12 450.00 L 673.46 450.00 L 689.81 450.00 L 706.15 388.12 L 722.50 450.00 L 738.85 450.00 L 755.19 450.00 L 771.54 450.00 L 787.88 450.00 L 804.23 450.00 L 820.58 450.00 L 836.92 450.00 L 853.27 450.00 L 869.62 450.00 L 885.96 450.00 L 902.31 450.00 L 918.65 285.00 L 935.00 326.25 L 935 450 L 85 450 Z"
+<path d="M 85.00 450.00 L 101.35 450.00 L 117.69 450.00 L 134.04 450.00 L 150.38 450.00 L 166.73 450.00 L 183.08 450.00 L 199.42 450.00 L 215.77 450.00 L 232.12 419.06 L 248.46 450.00 L 264.81 450.00 L 281.15 450.00 L 297.50 450.00 L 313.85 450.00 L 330.19 450.00 L 346.54 450.00 L 362.88 450.00 L 379.23 450.00 L 395.58 450.00 L 411.92 450.00 L 428.27 450.00 L 444.62 367.50 L 460.96 367.50 L 477.31 398.44 L 493.65 408.75 L 510.00 336.56 L 526.35 398.44 L 542.69 388.12 L 559.04 336.56 L 575.38 450.00 L 591.73 450.00 L 608.08 450.00 L 624.42 450.00 L 640.77 450.00 L 657.12 450.00 L 673.46 450.00 L 689.81 450.00 L 706.15 388.12 L 722.50 450.00 L 738.85 450.00 L 755.19 450.00 L 771.54 450.00 L 787.88 450.00 L 804.23 450.00 L 820.58 450.00 L 836.92 450.00 L 853.27 450.00 L 869.62 450.00 L 885.96 450.00 L 902.31 450.00 L 918.65 285.00 L 935.00 285.00 L 935 450 L 85 450 Z"
       fill="url(#area)"/>
 
 <!-- Diffused signal glow -->
@@ -295,6 +295,14 @@
                       r="4" fill="url(#pearl)"/>
             </g>
             
+            <g class="pulse">
+              <circle cx="935.00" cy="285.00"
+                      r="11" fill="#BDD0B9"
+                      filter="url(#glow)" opacity=".6"/>
+              <circle cx="935.00" cy="285.00"
+                      r="4" fill="url(#pearl)"/>
+            </g>
+            
 
 <!-- Travelling luminous pearl -->
 
@@ -319,71 +327,71 @@
 </g>
 
 
-            <text x="85.00" y="482"
-                  class="body" font-size="11">
-              DEC
-            </text>
-            
-            <text x="101.35" y="482"
-                  class="body" font-size="11">
-              JAN
-            </text>
-            
-            <text x="166.73" y="482"
-                  class="body" font-size="11">
-              FEB
-            </text>
-            
-            <text x="232.12" y="482"
-                  class="body" font-size="11">
-              MAR
-            </text>
-            
-            <text x="313.85" y="482"
-                  class="body" font-size="11">
-              APR
-            </text>
-            
-            <text x="379.23" y="482"
-                  class="body" font-size="11">
-              MAY
-            </text>
-            
-            <text x="460.96" y="482"
-                  class="body" font-size="11">
-              JUN
-            </text>
-            
-            <text x="526.35" y="482"
-                  class="body" font-size="11">
-              JUL
-            </text>
-            
-            <text x="591.73" y="482"
-                  class="body" font-size="11">
-              AUG
-            </text>
-            
-            <text x="673.46" y="482"
-                  class="body" font-size="11">
-              SEP
-            </text>
-            
-            <text x="738.85" y="482"
-                  class="body" font-size="11">
-              OCT
-            </text>
-            
-            <text x="804.23" y="482"
-                  class="body" font-size="11">
-              NOV
-            </text>
-            
-            <text x="885.96" y="482"
-                  class="body" font-size="11">
-              DEC
-            </text>
-            
+                <text x="85.00" y="482"
+                      class="body" font-size="11">
+                  DEC
+                </text>
+                
+                <text x="134.04" y="482"
+                      class="body" font-size="11">
+                  JAN
+                </text>
+                
+                <text x="183.08" y="482"
+                      class="body" font-size="11">
+                  FEB
+                </text>
+                
+                <text x="232.12" y="482"
+                      class="body" font-size="11">
+                  MAR
+                </text>
+                
+                <text x="313.85" y="482"
+                      class="body" font-size="11">
+                  APR
+                </text>
+                
+                <text x="379.23" y="482"
+                      class="body" font-size="11">
+                  MAY
+                </text>
+                
+                <text x="460.96" y="482"
+                      class="body" font-size="11">
+                  JUN
+                </text>
+                
+                <text x="526.35" y="482"
+                      class="body" font-size="11">
+                  JUL
+                </text>
+                
+                <text x="591.73" y="482"
+                      class="body" font-size="11">
+                  AUG
+                </text>
+                
+                <text x="673.46" y="482"
+                      class="body" font-size="11">
+                  SEP
+                </text>
+                
+                <text x="738.85" y="482"
+                      class="body" font-size="11">
+                  OCT
+                </text>
+                
+                <text x="804.23" y="482"
+                      class="body" font-size="11">
+                  NOV
+                </text>
+                
+                <text x="885.96" y="482"
+                      class="body" font-size="11">
+                  DEC
+                </text>
+                
 
 <text x="500" y="527"
       text-anchor="middle"
@@ -413,71 +421,71 @@
 </text>
 
 
-            <text x="65.00" y="646"
-                  class="body" font-size="11">
-              DEC
-            </text>
-            
-            <text x="81.42" y="646"
-                  class="body" font-size="11">
-              JAN
-            </text>
-            
-            <text x="147.08" y="646"
-                  class="body" font-size="11">
-              FEB
-            </text>
-            
-            <text x="212.74" y="646"
-                  class="body" font-size="11">
-              MAR
-            </text>
-            
-            <text x="294.81" y="646"
-                  class="body" font-size="11">
-              APR
-            </text>
-            
-            <text x="360.47" y="646"
-                  class="body" font-size="11">
-              MAY
-            </text>
-            
-            <text x="442.55" y="646"
-                  class="body" font-size="11">
-              JUN
-            </text>
-            
-            <text x="508.21" y="646"
-                  class="body" font-size="11">
-              JUL
-            </text>
-            
-            <text x="573.87" y="646"
-                  class="body" font-size="11">
-              AUG
-            </text>
-            
-            <text x="655.94" y="646"
-                  class="body" font-size="11">
-              SEP
-            </text>
-            
-            <text x="721.60" y="646"
-                  class="body" font-size="11">
-              OCT
-            </text>
-            
-            <text x="787.26" y="646"
-                  class="body" font-size="11">
-              NOV
-            </text>
-            
-            <text x="869.34" y="646"
-                  class="body" font-size="11">
-              DEC
-            </text>
-            
+                <text x="65.00" y="646"
+                      class="body" font-size="11">
+                  DEC
+                </text>
+                
+                <text x="114.25" y="646"
+                      class="body" font-size="11">
+                  JAN
+                </text>
+                
+                <text x="163.49" y="646"
+                      class="body" font-size="11">
+                  FEB
+                </text>
+                
+                <text x="212.74" y="646"
+                      class="body" font-size="11">
+                  MAR
+                </text>
+                
+                <text x="294.81" y="646"
+                      class="body" font-size="11">
+                  APR
+                </text>
+                
+                <text x="360.47" y="646"
+                      class="body" font-size="11">
+                  MAY
+                </text>
+                
+                <text x="442.55" y="646"
+                      class="body" font-size="11">
+                  JUN
+                </text>
+                
+                <text x="508.21" y="646"
+                      class="body" font-size="11">
+                  JUL
+                </text>
+                
+                <text x="573.87" y="646"
+                      class="body" font-size="11">
+                  AUG
+                </text>
+                
+                <text x="655.94" y="646"
+                      class="body" font-size="11">
+                  SEP
+                </text>
+                
+                <text x="721.60" y="646"
+                      class="body" font-size="11">
+                  OCT
+                </text>
+                
+                <text x="787.26" y="646"
+                      class="body" font-size="11">
+                  NOV
+                </text>
+                
+                <text x="869.34" y="646"
+                      class="body" font-size="11">
+                  DEC
+                </text>
+                
 
 
             <rect x="65.000" y="660.000"
@@ -5524,12 +5532,12 @@
                   width="13.915"
                   height="13.915"
                   rx="2"
-                  fill="#35483A"
+                  fill="#58765D"
                   stroke="#829782"
                   stroke-opacity=".18"
                   stroke-width=".7">
               <title>2026-12-28:
-                4 contributions</title>
+                8 contributions</title>
             </rect>
             
                 <g class="matrix-signal"
@@ -5541,7 +5549,7 @@
                         height="15.915"
                         rx="3"
                         fill="#BDD0B9"
-                        opacity="0.18"
+                        opacity="0.36"
                         filter="url(#matrixGlow)"/>
 
                   <rect x="918.585"
@@ -5550,10 +5558,22 @@
                         height="13.915"
                         rx="2"
                         fill="#E5F0DF"
-                        opacity="0.19"/>
+                        opacity="0.38"/>
 
                 </g>
                 
+            <rect x="918.585" y="692.830"
+                  width="13.915"
+                  height="13.915"
+                  rx="2"
+                  fill="#1B241E"
+                  stroke="#829782"
+                  stroke-opacity=".18"
+                  stroke-width=".7">
+              <title>2026-12-29:
+                0 contributions</title>
+            </rect>
+            
 
 <!-- Activity intensity legend -->
 
@@ -5606,7 +5626,7 @@
 
           <text x="20" y="78"
                 class="heading" font-size="39">
-            95
+            99
           </text>
 
           <text x="20" y="106"
@@ -5700,7 +5720,7 @@
 
 <text x="45" y="1131"
       class="meta" font-size="11">
-  GITHUB DATA / UPDATED 28 DEC 2026
+  GITHUB DATA / UPDATED 29 DEC 2026
 </text>
 
 <text x="950" y="1131"
